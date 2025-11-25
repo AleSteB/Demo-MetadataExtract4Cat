@@ -1,0 +1,4 @@
+{
+"base_ontology": "./ontologies/KnowledgeGraph.owl",
+"json_name": "testData_copy.json"
+}

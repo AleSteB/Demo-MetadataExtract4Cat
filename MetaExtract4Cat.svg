@@ -1,0 +1,1641 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="700"
+   height="604"
+   overflow="hidden"
+   version="1.1"
+   id="svg679"
+   sodipodi:docname="MetaExtract4Cat.svg"
+   inkscape:export-filename="MetaExtract4Cat.png"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview681"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.70778146"
+     inkscape:cx="283.27953"
+     inkscape:cy="217.58129"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="410"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg679" />
+  <defs
+     id="defs545">
+    <clipPath
+       id="clip0">
+      <rect
+         x="1729"
+         y="1270"
+         width="700"
+         height="604"
+         id="rect2" />
+    </clipPath>
+    <clipPath
+       id="clip1">
+      <rect
+         x="1898"
+         y="1300"
+         width="229"
+         height="227"
+         id="rect5" />
+    </clipPath>
+    <clipPath
+       id="clip2">
+      <rect
+         x="1898"
+         y="1300"
+         width="229"
+         height="227"
+         id="rect8" />
+    </clipPath>
+    <clipPath
+       id="clip3">
+      <rect
+         x="1898"
+         y="1300"
+         width="229"
+         height="227"
+         id="rect11" />
+    </clipPath>
+    <clipPath
+       id="clip4">
+      <rect
+         x="1793"
+         y="1512"
+         width="206"
+         height="208"
+         id="rect14" />
+    </clipPath>
+    <clipPath
+       id="clip5">
+      <rect
+         x="1793"
+         y="1512"
+         width="206"
+         height="208"
+         id="rect17" />
+    </clipPath>
+    <clipPath
+       id="clip6">
+      <rect
+         x="1793"
+         y="1512"
+         width="206"
+         height="208"
+         id="rect20" />
+    </clipPath>
+    <linearGradient
+       x1="2183"
+       y1="1395"
+       x2="2183"
+       y2="1777.79"
+       gradientUnits="userSpaceOnUse"
+       spreadMethod="reflect"
+       id="fill7">
+      <stop
+         offset="0"
+         stop-color="#006992"
+         id="stop23" />
+      <stop
+         offset="0.00699301"
+         stop-color="#016A91"
+         id="stop25" />
+      <stop
+         offset="0.013986"
+         stop-color="#036B91"
+         id="stop27" />
+      <stop
+         offset="0.020979"
+         stop-color="#056C91"
+         id="stop29" />
+      <stop
+         offset="0.027972"
+         stop-color="#076D91"
+         id="stop31" />
+      <stop
+         offset="0.034965"
+         stop-color="#096F91"
+         id="stop33" />
+      <stop
+         offset="0.041958"
+         stop-color="#0B7091"
+         id="stop35" />
+      <stop
+         offset="0.048951"
+         stop-color="#0C7191"
+         id="stop37" />
+      <stop
+         offset="0.0559441"
+         stop-color="#0E7291"
+         id="stop39" />
+      <stop
+         offset="0.0629371"
+         stop-color="#107391"
+         id="stop41" />
+      <stop
+         offset="0.0699301"
+         stop-color="#127491"
+         id="stop43" />
+      <stop
+         offset="0.0769231"
+         stop-color="#147691"
+         id="stop45" />
+      <stop
+         offset="0.0839161"
+         stop-color="#157791"
+         id="stop47" />
+      <stop
+         offset="0.0909091"
+         stop-color="#177891"
+         id="stop49" />
+      <stop
+         offset="0.0979021"
+         stop-color="#197990"
+         id="stop51" />
+      <stop
+         offset="0.104895"
+         stop-color="#1B7A90"
+         id="stop53" />
+      <stop
+         offset="0.111888"
+         stop-color="#1C7B90"
+         id="stop55" />
+      <stop
+         offset="0.118881"
+         stop-color="#1E7C90"
+         id="stop57" />
+      <stop
+         offset="0.125874"
+         stop-color="#207D90"
+         id="stop59" />
+      <stop
+         offset="0.132867"
+         stop-color="#217F90"
+         id="stop61" />
+      <stop
+         offset="0.13986"
+         stop-color="#23808F"
+         id="stop63" />
+      <stop
+         offset="0.146853"
+         stop-color="#25818F"
+         id="stop65" />
+      <stop
+         offset="0.153846"
+         stop-color="#26828F"
+         id="stop67" />
+      <stop
+         offset="0.160839"
+         stop-color="#28838F"
+         id="stop69" />
+      <stop
+         offset="0.167832"
+         stop-color="#29848F"
+         id="stop71" />
+      <stop
+         offset="0.174825"
+         stop-color="#2B858E"
+         id="stop73" />
+      <stop
+         offset="0.181818"
+         stop-color="#2D868E"
+         id="stop75" />
+      <stop
+         offset="0.188811"
+         stop-color="#2E878E"
+         id="stop77" />
+      <stop
+         offset="0.195804"
+         stop-color="#30888E"
+         id="stop79" />
+      <stop
+         offset="0.202797"
+         stop-color="#31898D"
+         id="stop81" />
+      <stop
+         offset="0.20979"
+         stop-color="#338A8D"
+         id="stop83" />
+      <stop
+         offset="0.216783"
+         stop-color="#348B8D"
+         id="stop85" />
+      <stop
+         offset="0.223776"
+         stop-color="#368C8C"
+         id="stop87" />
+      <stop
+         offset="0.230769"
+         stop-color="#378D8C"
+         id="stop89" />
+      <stop
+         offset="0.237762"
+         stop-color="#398E8C"
+         id="stop91" />
+      <stop
+         offset="0.244755"
+         stop-color="#3A8F8B"
+         id="stop93" />
+      <stop
+         offset="0.251748"
+         stop-color="#3C908B"
+         id="stop95" />
+      <stop
+         offset="0.258741"
+         stop-color="#3D918B"
+         id="stop97" />
+      <stop
+         offset="0.265734"
+         stop-color="#3F928A"
+         id="stop99" />
+      <stop
+         offset="0.272727"
+         stop-color="#40938A"
+         id="stop101" />
+      <stop
+         offset="0.27972"
+         stop-color="#42948A"
+         id="stop103" />
+      <stop
+         offset="0.286713"
+         stop-color="#439589"
+         id="stop105" />
+      <stop
+         offset="0.293706"
+         stop-color="#449689"
+         id="stop107" />
+      <stop
+         offset="0.300699"
+         stop-color="#469689"
+         id="stop109" />
+      <stop
+         offset="0.307692"
+         stop-color="#479788"
+         id="stop111" />
+      <stop
+         offset="0.314685"
+         stop-color="#499888"
+         id="stop113" />
+      <stop
+         offset="0.321678"
+         stop-color="#4A9987"
+         id="stop115" />
+      <stop
+         offset="0.328671"
+         stop-color="#4B9A87"
+         id="stop117" />
+      <stop
+         offset="0.335664"
+         stop-color="#4D9B87"
+         id="stop119" />
+      <stop
+         offset="0.342657"
+         stop-color="#4E9C86"
+         id="stop121" />
+      <stop
+         offset="0.34965"
+         stop-color="#4F9D86"
+         id="stop123" />
+      <stop
+         offset="0.356643"
+         stop-color="#519D85"
+         id="stop125" />
+      <stop
+         offset="0.363636"
+         stop-color="#529E85"
+         id="stop127" />
+      <stop
+         offset="0.370629"
+         stop-color="#539F84"
+         id="stop129" />
+      <stop
+         offset="0.377622"
+         stop-color="#54A084"
+         id="stop131" />
+      <stop
+         offset="0.384615"
+         stop-color="#56A183"
+         id="stop133" />
+      <stop
+         offset="0.391608"
+         stop-color="#57A183"
+         id="stop135" />
+      <stop
+         offset="0.398601"
+         stop-color="#58A283"
+         id="stop137" />
+      <stop
+         offset="0.405594"
+         stop-color="#59A382"
+         id="stop139" />
+      <stop
+         offset="0.412587"
+         stop-color="#5AA482"
+         id="stop141" />
+      <stop
+         offset="0.41958"
+         stop-color="#5CA581"
+         id="stop143" />
+      <stop
+         offset="0.426573"
+         stop-color="#5DA580"
+         id="stop145" />
+      <stop
+         offset="0.433566"
+         stop-color="#5EA680"
+         id="stop147" />
+      <stop
+         offset="0.440559"
+         stop-color="#5FA77F"
+         id="stop149" />
+      <stop
+         offset="0.447552"
+         stop-color="#60A87F"
+         id="stop151" />
+      <stop
+         offset="0.454545"
+         stop-color="#61A87E"
+         id="stop153" />
+      <stop
+         offset="0.461538"
+         stop-color="#62A97E"
+         id="stop155" />
+      <stop
+         offset="0.468531"
+         stop-color="#63AA7D"
+         id="stop157" />
+      <stop
+         offset="0.475524"
+         stop-color="#65AA7D"
+         id="stop159" />
+      <stop
+         offset="0.482517"
+         stop-color="#66AB7C"
+         id="stop161" />
+      <stop
+         offset="0.48951"
+         stop-color="#67AC7B"
+         id="stop163" />
+      <stop
+         offset="0.496504"
+         stop-color="#68AD7B"
+         id="stop165" />
+      <stop
+         offset="0.503497"
+         stop-color="#69AD7A"
+         id="stop167" />
+      <stop
+         offset="0.51049"
+         stop-color="#6AAE7A"
+         id="stop169" />
+      <stop
+         offset="0.517483"
+         stop-color="#6BAF79"
+         id="stop171" />
+      <stop
+         offset="0.524476"
+         stop-color="#6CAF78"
+         id="stop173" />
+      <stop
+         offset="0.531469"
+         stop-color="#6DB078"
+         id="stop175" />
+      <stop
+         offset="0.538462"
+         stop-color="#6EB077"
+         id="stop177" />
+      <stop
+         offset="0.545455"
+         stop-color="#6FB177"
+         id="stop179" />
+      <stop
+         offset="0.552448"
+         stop-color="#70B276"
+         id="stop181" />
+      <stop
+         offset="0.559441"
+         stop-color="#71B275"
+         id="stop183" />
+      <stop
+         offset="0.566434"
+         stop-color="#71B375"
+         id="stop185" />
+      <stop
+         offset="0.573427"
+         stop-color="#72B374"
+         id="stop187" />
+      <stop
+         offset="0.58042"
+         stop-color="#73B473"
+         id="stop189" />
+      <stop
+         offset="0.587413"
+         stop-color="#74B573"
+         id="stop191" />
+      <stop
+         offset="0.594406"
+         stop-color="#75B572"
+         id="stop193" />
+      <stop
+         offset="0.601399"
+         stop-color="#76B671"
+         id="stop195" />
+      <stop
+         offset="0.608392"
+         stop-color="#77B670"
+         id="stop197" />
+      <stop
+         offset="0.615385"
+         stop-color="#77B770"
+         id="stop199" />
+      <stop
+         offset="0.622378"
+         stop-color="#78B76F"
+         id="stop201" />
+      <stop
+         offset="0.629371"
+         stop-color="#79B86E"
+         id="stop203" />
+      <stop
+         offset="0.636364"
+         stop-color="#7AB86E"
+         id="stop205" />
+      <stop
+         offset="0.643357"
+         stop-color="#7BB96D"
+         id="stop207" />
+      <stop
+         offset="0.65035"
+         stop-color="#7BB96C"
+         id="stop209" />
+      <stop
+         offset="0.657343"
+         stop-color="#7CBA6B"
+         id="stop211" />
+      <stop
+         offset="0.664336"
+         stop-color="#7DBA6A"
+         id="stop213" />
+      <stop
+         offset="0.671329"
+         stop-color="#7EBB6A"
+         id="stop215" />
+      <stop
+         offset="0.678322"
+         stop-color="#7EBB69"
+         id="stop217" />
+      <stop
+         offset="0.685315"
+         stop-color="#7FBC68"
+         id="stop219" />
+      <stop
+         offset="0.692308"
+         stop-color="#80BC67"
+         id="stop221" />
+      <stop
+         offset="0.699301"
+         stop-color="#80BD67"
+         id="stop223" />
+      <stop
+         offset="0.706294"
+         stop-color="#81BD66"
+         id="stop225" />
+      <stop
+         offset="0.713287"
+         stop-color="#82BD65"
+         id="stop227" />
+      <stop
+         offset="0.72028"
+         stop-color="#82BE64"
+         id="stop229" />
+      <stop
+         offset="0.727273"
+         stop-color="#83BE63"
+         id="stop231" />
+      <stop
+         offset="0.734266"
+         stop-color="#83BF62"
+         id="stop233" />
+      <stop
+         offset="0.741259"
+         stop-color="#84BF62"
+         id="stop235" />
+      <stop
+         offset="0.748252"
+         stop-color="#85BF61"
+         id="stop237" />
+      <stop
+         offset="0.755245"
+         stop-color="#85C060"
+         id="stop239" />
+      <stop
+         offset="0.762238"
+         stop-color="#86C05F"
+         id="stop241" />
+      <stop
+         offset="0.769231"
+         stop-color="#86C05E"
+         id="stop243" />
+      <stop
+         offset="0.776224"
+         stop-color="#87C15D"
+         id="stop245" />
+      <stop
+         offset="0.783217"
+         stop-color="#87C15C"
+         id="stop247" />
+      <stop
+         offset="0.79021"
+         stop-color="#88C15B"
+         id="stop249" />
+      <stop
+         offset="0.797203"
+         stop-color="#88C25B"
+         id="stop251" />
+      <stop
+         offset="0.804196"
+         stop-color="#89C25A"
+         id="stop253" />
+      <stop
+         offset="0.811189"
+         stop-color="#89C259"
+         id="stop255" />
+      <stop
+         offset="0.818182"
+         stop-color="#8AC358"
+         id="stop257" />
+      <stop
+         offset="0.825175"
+         stop-color="#8AC357"
+         id="stop259" />
+      <stop
+         offset="0.832168"
+         stop-color="#8AC356"
+         id="stop261" />
+      <stop
+         offset="0.839161"
+         stop-color="#8BC355"
+         id="stop263" />
+      <stop
+         offset="0.846154"
+         stop-color="#8BC454"
+         id="stop265" />
+      <stop
+         offset="0.853147"
+         stop-color="#8CC453"
+         id="stop267" />
+      <stop
+         offset="0.86014"
+         stop-color="#8CC452"
+         id="stop269" />
+      <stop
+         offset="0.867133"
+         stop-color="#8CC451"
+         id="stop271" />
+      <stop
+         offset="0.874126"
+         stop-color="#8DC550"
+         id="stop273" />
+      <stop
+         offset="0.881119"
+         stop-color="#8DC54F"
+         id="stop275" />
+      <stop
+         offset="0.888112"
+         stop-color="#8DC54E"
+         id="stop277" />
+      <stop
+         offset="0.895105"
+         stop-color="#8DC54D"
+         id="stop279" />
+      <stop
+         offset="0.902098"
+         stop-color="#8EC54C"
+         id="stop281" />
+      <stop
+         offset="0.909091"
+         stop-color="#8EC54B"
+         id="stop283" />
+      <stop
+         offset="0.916084"
+         stop-color="#8EC64A"
+         id="stop285" />
+      <stop
+         offset="0.923077"
+         stop-color="#8EC649"
+         id="stop287" />
+      <stop
+         offset="0.93007"
+         stop-color="#8FC648"
+         id="stop289" />
+      <stop
+         offset="0.937063"
+         stop-color="#8FC647"
+         id="stop291" />
+      <stop
+         offset="0.944056"
+         stop-color="#8FC646"
+         id="stop293" />
+      <stop
+         offset="0.951049"
+         stop-color="#8FC645"
+         id="stop295" />
+      <stop
+         offset="0.958042"
+         stop-color="#8FC644"
+         id="stop297" />
+      <stop
+         offset="0.965035"
+         stop-color="#8FC643"
+         id="stop299" />
+      <stop
+         offset="0.972028"
+         stop-color="#8FC642"
+         id="stop301" />
+      <stop
+         offset="0.979021"
+         stop-color="#8FC641"
+         id="stop303" />
+      <stop
+         offset="0.986014"
+         stop-color="#8FC640"
+         id="stop305" />
+      <stop
+         offset="0.993007"
+         stop-color="#8FC63F"
+         id="stop307" />
+      <stop
+         offset="1"
+         stop-color="#90C73E"
+         id="stop309" />
+    </linearGradient>
+    <linearGradient
+       x1="2183"
+       y1="1395"
+       x2="2183"
+       y2="1777.79"
+       gradientUnits="userSpaceOnUse"
+       spreadMethod="reflect"
+       id="fill8">
+      <stop
+         offset="0"
+         stop-color="#005475"
+         id="stop312" />
+      <stop
+         offset="0.00869565"
+         stop-color="#015574"
+         id="stop314" />
+      <stop
+         offset="0.0173913"
+         stop-color="#035674"
+         id="stop316" />
+      <stop
+         offset="0.026087"
+         stop-color="#055774"
+         id="stop318" />
+      <stop
+         offset="0.0347826"
+         stop-color="#075874"
+         id="stop320" />
+      <stop
+         offset="0.0434783"
+         stop-color="#095A74"
+         id="stop322" />
+      <stop
+         offset="0.0521739"
+         stop-color="#0B5B74"
+         id="stop324" />
+      <stop
+         offset="0.0608696"
+         stop-color="#0C5C74"
+         id="stop326" />
+      <stop
+         offset="0.0695652"
+         stop-color="#0E5D74"
+         id="stop328" />
+      <stop
+         offset="0.0782609"
+         stop-color="#105E74"
+         id="stop330" />
+      <stop
+         offset="0.0869565"
+         stop-color="#125F74"
+         id="stop332" />
+      <stop
+         offset="0.0956522"
+         stop-color="#136174"
+         id="stop334" />
+      <stop
+         offset="0.104348"
+         stop-color="#156274"
+         id="stop336" />
+      <stop
+         offset="0.113043"
+         stop-color="#176373"
+         id="stop338" />
+      <stop
+         offset="0.121739"
+         stop-color="#196473"
+         id="stop340" />
+      <stop
+         offset="0.130435"
+         stop-color="#1A6573"
+         id="stop342" />
+      <stop
+         offset="0.13913"
+         stop-color="#1C6673"
+         id="stop344" />
+      <stop
+         offset="0.147826"
+         stop-color="#1E6773"
+         id="stop346" />
+      <stop
+         offset="0.156522"
+         stop-color="#1F6872"
+         id="stop348" />
+      <stop
+         offset="0.165217"
+         stop-color="#216972"
+         id="stop350" />
+      <stop
+         offset="0.173913"
+         stop-color="#226A72"
+         id="stop352" />
+      <stop
+         offset="0.182609"
+         stop-color="#246B72"
+         id="stop354" />
+      <stop
+         offset="0.191304"
+         stop-color="#266C71"
+         id="stop356" />
+      <stop
+         offset="0.2"
+         stop-color="#276D71"
+         id="stop358" />
+      <stop
+         offset="0.208696"
+         stop-color="#296E71"
+         id="stop360" />
+      <stop
+         offset="0.217391"
+         stop-color="#2A7071"
+         id="stop362" />
+      <stop
+         offset="0.226087"
+         stop-color="#2C7070"
+         id="stop364" />
+      <stop
+         offset="0.234783"
+         stop-color="#2D7170"
+         id="stop366" />
+      <stop
+         offset="0.243478"
+         stop-color="#2F7270"
+         id="stop368" />
+      <stop
+         offset="0.252174"
+         stop-color="#30736F"
+         id="stop370" />
+      <stop
+         offset="0.26087"
+         stop-color="#32746F"
+         id="stop372" />
+      <stop
+         offset="0.269565"
+         stop-color="#33756F"
+         id="stop374" />
+      <stop
+         offset="0.278261"
+         stop-color="#35766E"
+         id="stop376" />
+      <stop
+         offset="0.286957"
+         stop-color="#36776E"
+         id="stop378" />
+      <stop
+         offset="0.295652"
+         stop-color="#37786E"
+         id="stop380" />
+      <stop
+         offset="0.304348"
+         stop-color="#39796D"
+         id="stop382" />
+      <stop
+         offset="0.313043"
+         stop-color="#3A7A6D"
+         id="stop384" />
+      <stop
+         offset="0.321739"
+         stop-color="#3B7B6D"
+         id="stop386" />
+      <stop
+         offset="0.330435"
+         stop-color="#3D7C6C"
+         id="stop388" />
+      <stop
+         offset="0.33913"
+         stop-color="#3E7D6C"
+         id="stop390" />
+      <stop
+         offset="0.347826"
+         stop-color="#3F7D6B"
+         id="stop392" />
+      <stop
+         offset="0.356522"
+         stop-color="#417E6B"
+         id="stop394" />
+      <stop
+         offset="0.365217"
+         stop-color="#427F6A"
+         id="stop396" />
+      <stop
+         offset="0.373913"
+         stop-color="#43806A"
+         id="stop398" />
+      <stop
+         offset="0.382609"
+         stop-color="#458169"
+         id="stop400" />
+      <stop
+         offset="0.391304"
+         stop-color="#468269"
+         id="stop402" />
+      <stop
+         offset="0.4"
+         stop-color="#478268"
+         id="stop404" />
+      <stop
+         offset="0.408696"
+         stop-color="#488368"
+         id="stop406" />
+      <stop
+         offset="0.417391"
+         stop-color="#498467"
+         id="stop408" />
+      <stop
+         offset="0.426087"
+         stop-color="#4B8567"
+         id="stop410" />
+      <stop
+         offset="0.434783"
+         stop-color="#4C8566"
+         id="stop412" />
+      <stop
+         offset="0.443478"
+         stop-color="#4D8666"
+         id="stop414" />
+      <stop
+         offset="0.452174"
+         stop-color="#4E8765"
+         id="stop416" />
+      <stop
+         offset="0.46087"
+         stop-color="#4F8865"
+         id="stop418" />
+      <stop
+         offset="0.469565"
+         stop-color="#508864"
+         id="stop420" />
+      <stop
+         offset="0.478261"
+         stop-color="#518964"
+         id="stop422" />
+      <stop
+         offset="0.486957"
+         stop-color="#528A63"
+         id="stop424" />
+      <stop
+         offset="0.495652"
+         stop-color="#538A63"
+         id="stop426" />
+      <stop
+         offset="0.504348"
+         stop-color="#548B62"
+         id="stop428" />
+      <stop
+         offset="0.513043"
+         stop-color="#558C61"
+         id="stop430" />
+      <stop
+         offset="0.521739"
+         stop-color="#568C61"
+         id="stop432" />
+      <stop
+         offset="0.530435"
+         stop-color="#578D60"
+         id="stop434" />
+      <stop
+         offset="0.53913"
+         stop-color="#588E5F"
+         id="stop436" />
+      <stop
+         offset="0.547826"
+         stop-color="#598E5F"
+         id="stop438" />
+      <stop
+         offset="0.556522"
+         stop-color="#5A8F5E"
+         id="stop440" />
+      <stop
+         offset="0.565217"
+         stop-color="#5B905E"
+         id="stop442" />
+      <stop
+         offset="0.573913"
+         stop-color="#5C905D"
+         id="stop444" />
+      <stop
+         offset="0.582609"
+         stop-color="#5D915C"
+         id="stop446" />
+      <stop
+         offset="0.591304"
+         stop-color="#5E915B"
+         id="stop448" />
+      <stop
+         offset="0.6"
+         stop-color="#5F925B"
+         id="stop450" />
+      <stop
+         offset="0.608696"
+         stop-color="#60925A"
+         id="stop452" />
+      <stop
+         offset="0.617391"
+         stop-color="#609359"
+         id="stop454" />
+      <stop
+         offset="0.626087"
+         stop-color="#619359"
+         id="stop456" />
+      <stop
+         offset="0.634783"
+         stop-color="#629458"
+         id="stop458" />
+      <stop
+         offset="0.643478"
+         stop-color="#639557"
+         id="stop460" />
+      <stop
+         offset="0.652174"
+         stop-color="#639556"
+         id="stop462" />
+      <stop
+         offset="0.66087"
+         stop-color="#649556"
+         id="stop464" />
+      <stop
+         offset="0.669565"
+         stop-color="#659655"
+         id="stop466" />
+      <stop
+         offset="0.678261"
+         stop-color="#669654"
+         id="stop468" />
+      <stop
+         offset="0.686957"
+         stop-color="#669753"
+         id="stop470" />
+      <stop
+         offset="0.695652"
+         stop-color="#679753"
+         id="stop472" />
+      <stop
+         offset="0.704348"
+         stop-color="#689852"
+         id="stop474" />
+      <stop
+         offset="0.713043"
+         stop-color="#689851"
+         id="stop476" />
+      <stop
+         offset="0.721739"
+         stop-color="#699950"
+         id="stop478" />
+      <stop
+         offset="0.730435"
+         stop-color="#6A994F"
+         id="stop480" />
+      <stop
+         offset="0.73913"
+         stop-color="#6A994E"
+         id="stop482" />
+      <stop
+         offset="0.747826"
+         stop-color="#6B9A4E"
+         id="stop484" />
+      <stop
+         offset="0.756522"
+         stop-color="#6B9A4D"
+         id="stop486" />
+      <stop
+         offset="0.765217"
+         stop-color="#6C9A4C"
+         id="stop488" />
+      <stop
+         offset="0.773913"
+         stop-color="#6C9B4B"
+         id="stop490" />
+      <stop
+         offset="0.782609"
+         stop-color="#6D9B4A"
+         id="stop492" />
+      <stop
+         offset="0.791304"
+         stop-color="#6D9B49"
+         id="stop494" />
+      <stop
+         offset="0.8"
+         stop-color="#6E9C48"
+         id="stop496" />
+      <stop
+         offset="0.808696"
+         stop-color="#6E9C48"
+         id="stop498" />
+      <stop
+         offset="0.817391"
+         stop-color="#6F9C47"
+         id="stop500" />
+      <stop
+         offset="0.826087"
+         stop-color="#6F9D46"
+         id="stop502" />
+      <stop
+         offset="0.834783"
+         stop-color="#709D45"
+         id="stop504" />
+      <stop
+         offset="0.843478"
+         stop-color="#709D44"
+         id="stop506" />
+      <stop
+         offset="0.852174"
+         stop-color="#709D43"
+         id="stop508" />
+      <stop
+         offset="0.86087"
+         stop-color="#719E42"
+         id="stop510" />
+      <stop
+         offset="0.869565"
+         stop-color="#719E41"
+         id="stop512" />
+      <stop
+         offset="0.878261"
+         stop-color="#719E40"
+         id="stop514" />
+      <stop
+         offset="0.886957"
+         stop-color="#729E3F"
+         id="stop516" />
+      <stop
+         offset="0.895652"
+         stop-color="#729E3E"
+         id="stop518" />
+      <stop
+         offset="0.904348"
+         stop-color="#729F3D"
+         id="stop520" />
+      <stop
+         offset="0.913043"
+         stop-color="#729F3C"
+         id="stop522" />
+      <stop
+         offset="0.921739"
+         stop-color="#739F3B"
+         id="stop524" />
+      <stop
+         offset="0.930435"
+         stop-color="#739F3A"
+         id="stop526" />
+      <stop
+         offset="0.93913"
+         stop-color="#739F39"
+         id="stop528" />
+      <stop
+         offset="0.947826"
+         stop-color="#739F38"
+         id="stop530" />
+      <stop
+         offset="0.956522"
+         stop-color="#739F37"
+         id="stop532" />
+      <stop
+         offset="0.965217"
+         stop-color="#739F36"
+         id="stop534" />
+      <stop
+         offset="0.973913"
+         stop-color="#739F35"
+         id="stop536" />
+      <stop
+         offset="0.982609"
+         stop-color="#739F34"
+         id="stop538" />
+      <stop
+         offset="0.991304"
+         stop-color="#739F33"
+         id="stop540" />
+      <stop
+         offset="1"
+         stop-color="#74A032"
+         id="stop542" />
+    </linearGradient>
+  </defs>
+  <rect
+     style="fill:#ffffff;stroke:#000000;stroke-width:1.32661;stroke-linecap:round;stroke-miterlimit:0;paint-order:markers fill stroke"
+     id="rect1016"
+     width="1029.979"
+     height="864.67371"
+     x="-138.46082"
+     y="-127.1579" />
+  <g
+     clip-path="url(#clip0)"
+     transform="translate(-1729 -1270)"
+     id="g677">
+    <path
+       d="M1737 1572 1884.5 1277 2273.5 1277 2421 1572 2273.5 1867 1884.5 1867Z"
+       stroke="#000000"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path547" />
+    <g
+       clip-path="url(#clip1)"
+       id="g565">
+      <g
+         clip-path="url(#clip2)"
+         id="g563">
+        <g
+           clip-path="url(#clip3)"
+           id="g561">
+          <path
+             d="M54.3854 193.896 54.3854 33.1041 113.5 33.1041 113.5 82.7604 172.614 82.7604 172.614 193.896 54.3854 193.896ZM127.687 39.0156 157.245 68.5729 127.687 68.5729 127.687 39.0156ZM127.687 18.9167 40.1979 18.9167 40.1979 208.083 186.802 208.083 186.802 70.9375 127.687 18.9167Z"
+             fill="#006992"
+             transform="matrix(1 0 0 1 1899 1300)"
+             id="path549" />
+          <path
+             d="M68.5729 106.406 158.427 106.406 158.427 115.865 68.5729 115.865Z"
+             fill="#006992"
+             transform="matrix(1 0 0 1 1899 1300)"
+             id="path551" />
+          <path
+             d="M68.5729 87.4895 99.3124 87.4895 99.3124 96.9479 68.5729 96.9479Z"
+             fill="#006992"
+             transform="matrix(1 0 0 1 1899 1300)"
+             id="path553" />
+          <path
+             d="M68.5729 125.323 158.427 125.323 158.427 134.781 68.5729 134.781Z"
+             fill="#006992"
+             transform="matrix(1 0 0 1 1899 1300)"
+             id="path555" />
+          <path
+             d="M68.5729 144.24 158.427 144.24 158.427 153.698 68.5729 153.698Z"
+             fill="#006992"
+             transform="matrix(1 0 0 1 1899 1300)"
+             id="path557" />
+          <path
+             d="M68.5729 163.156 158.427 163.156 158.427 172.614 68.5729 172.614Z"
+             fill="#006992"
+             transform="matrix(1 0 0 1 1899 1300)"
+             id="path559" />
+        </g>
+      </g>
+    </g>
+    <rect
+       x="2173"
+       y="1482"
+       width="172"
+       height="181"
+       stroke="#C55A11"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       id="rect567" />
+    <path
+       d="M2194.5 1545.5 2218.5 1497.5 2242.5 1545.5Z"
+       stroke="#C55A11"
+       stroke-width="4.58333"
+       stroke-miterlimit="8"
+       fill="#C55A11"
+       fill-rule="evenodd"
+       id="path569" />
+    <path
+       d="M2276.5 1521.5C2276.5 1508.25 2287.25 1497.5 2300.5 1497.5 2313.75 1497.5 2324.5 1508.25 2324.5 1521.5 2324.5 1534.75 2313.75 1545.5 2300.5 1545.5 2287.25 1545.5 2276.5 1534.75 2276.5 1521.5Z"
+       stroke="#C55A11"
+       stroke-width="4.58333"
+       stroke-miterlimit="8"
+       fill="#C55A11"
+       fill-rule="evenodd"
+       id="path571" />
+    <rect
+       x="2194.5"
+       y="1589.5"
+       width="48.0002"
+       height="49.0001"
+       stroke="#C55A11"
+       stroke-width="4.58333"
+       stroke-miterlimit="8"
+       fill="#C55A11"
+       id="rect573" />
+    <path
+       d="M2276.5 1614 2300.5 1589.5 2324.5 1614 2300.5 1638.5Z"
+       stroke="#C55A11"
+       stroke-width="4.58333"
+       stroke-miterlimit="8"
+       fill="#C55A11"
+       fill-rule="evenodd"
+       id="path575" />
+    <path
+       d="M1917 1746C1917 1737.16 1962.22 1730 2018 1730 2073.78 1730 2119 1737.16 2119 1746L2119 1810C2119 1818.84 2073.78 1826 2018 1826 1962.22 1826 1917 1818.84 1917 1810Z"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path577" />
+    <path
+       d="M2119 1746C2119 1754.84 2073.78 1762 2018 1762 1962.22 1762 1917 1754.84 1917 1746"
+       stroke="#90C73E"
+       stroke-width="10.3125"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path579" />
+    <path
+       d="M1917 1746C1917 1737.16 1962.22 1730 2018 1730 2073.78 1730 2119 1737.16 2119 1746L2119 1810C2119 1818.84 2073.78 1826 2018 1826 1962.22 1826 1917 1818.84 1917 1810Z"
+       stroke="#90C73E"
+       stroke-width="10.3125"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path581" />
+    <path
+       d="M1917 1682C1917 1673.16 1962.22 1666 2018 1666 2073.78 1666 2119 1673.16 2119 1682L2119 1746C2119 1754.84 2073.78 1762 2018 1762 1962.22 1762 1917 1754.84 1917 1746Z"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path583" />
+    <path
+       d="M2119 1682C2119 1690.84 2073.78 1698 2018 1698 1962.22 1698 1917 1690.84 1917 1682"
+       stroke="#90C73E"
+       stroke-width="10.3125"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path585" />
+    <path
+       d="M1917 1682C1917 1673.16 1962.22 1666 2018 1666 2073.78 1666 2119 1673.16 2119 1682L2119 1746C2119 1754.84 2073.78 1762 2018 1762 1962.22 1762 1917 1754.84 1917 1746Z"
+       stroke="#90C73E"
+       stroke-width="10.3125"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path587" />
+    <path
+       d="M1917 1616C1917 1607.16 1962.22 1600 2018 1600 2073.78 1600 2119 1607.16 2119 1616L2119 1680C2119 1688.84 2073.78 1696 2018 1696 1962.22 1696 1917 1688.84 1917 1680Z"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path589" />
+    <path
+       d="M2119 1616C2119 1624.84 2073.78 1632 2018 1632 1962.22 1632 1917 1624.84 1917 1616"
+       stroke="#90C73E"
+       stroke-width="10.3125"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path591" />
+    <path
+       d="M1917 1616C1917 1607.16 1962.22 1600 2018 1600 2073.78 1600 2119 1607.16 2119 1616L2119 1680C2119 1688.84 2073.78 1696 2018 1696 1962.22 1696 1917 1688.84 1917 1680Z"
+       stroke="#90C73E"
+       stroke-width="10.3125"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path593" />
+    <path
+       d="M1934 1754C1934 1746.82 1940.04 1741 1947.5 1741 1954.96 1741 1961 1746.82 1961 1754 1961 1761.18 1954.96 1767 1947.5 1767 1940.04 1767 1934 1761.18 1934 1754Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path595" />
+    <path
+       d="M2009 1652.5C2009 1645.04 2015.04 1639 2022.5 1639 2029.96 1639 2036 1645.04 2036 1652.5 2036 1659.96 2029.96 1666 2022.5 1666 2015.04 1666 2009 1659.96 2009 1652.5Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path597" />
+    <path
+       d="M1959 1702.5C1959 1695.04 1965.04 1689 1972.5 1689 1979.96 1689 1986 1695.04 1986 1702.5 1986 1709.96 1979.96 1716 1972.5 1716 1965.04 1716 1959 1709.96 1959 1702.5Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path599" />
+    <path
+       d="M0 0 15.5653 28.8505"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       transform="matrix(-1 0 0 1 1963.57 1712)"
+       id="path601" />
+    <path
+       d="M1982 1712 2016.94 1730.68"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path603" />
+    <path
+       d="M0 0 40.5073 27.5213"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       transform="matrix(-1 0 0 1 2013.51 1662)"
+       id="path605" />
+    <path
+       d="M2009 1702.5C2009 1695.04 2015.04 1689 2022.5 1689 2029.96 1689 2036 1695.04 2036 1702.5 2036 1709.96 2029.96 1716 2022.5 1716 2015.04 1716 2009 1709.96 2009 1702.5Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path607" />
+    <path
+       d="M0 0 0.000360892 23.6374"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       transform="matrix(1 0 0 -1 2022 1689.64)"
+       id="path609" />
+    <path
+       d="M2060 1756.5C2060 1749.04 2066.04 1743 2073.5 1743 2080.96 1743 2087 1749.04 2087 1756.5 2087 1763.96 2080.96 1770 2073.5 1770 2066.04 1770 2060 1763.96 2060 1756.5Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path611" />
+    <path
+       d="M2060 1702.5C2060 1695.04 2066.04 1689 2073.5 1689 2080.96 1689 2087 1695.04 2087 1702.5 2087 1709.96 2080.96 1716 2073.5 1716 2066.04 1716 2060 1709.96 2060 1702.5Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path613" />
+    <path
+       d="M2074 1716 2074 1743.21"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path615" />
+    <path
+       d="M2073.74 1689.52 2032 1662"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path617" />
+    <path
+       d="M2004 1744C2004 1736.82 2009.82 1731 2017 1731 2024.18 1731 2030 1736.82 2030 1744 2030 1751.18 2024.18 1757 2017 1757 2009.82 1757 2004 1751.18 2004 1744Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path619" />
+    <path
+       d="M2028 1795.5C2028 1788.04 2033.82 1782 2041 1782 2048.18 1782 2054 1788.04 2054 1795.5 2054 1802.96 2048.18 1809 2041 1809 2033.82 1809 2028 1802.96 2028 1795.5Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path621" />
+    <path
+       d="M2040.61 1781.72 2026 1753"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path623" />
+    <path
+       d="M1979 1794.5C1979 1787.04 1984.82 1781 1992 1781 1999.18 1781 2005 1787.04 2005 1794.5 2005 1801.96 1999.18 1808 1992 1808 1984.82 1808 1979 1801.96 1979 1794.5Z"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path625" />
+    <path
+       d="M0 0 15.5653 27.701"
+       stroke="#FFFFFF"
+       stroke-width="13.75"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       transform="matrix(1 0 0 -1 1992 1780.7)"
+       id="path627" />
+    <path
+       d="M1934.5 1754.5C1934.5 1747.32 1940.54 1741.5 1948 1741.5 1955.46 1741.5 1961.5 1747.32 1961.5 1754.5 1961.5 1761.68 1955.46 1767.5 1948 1767.5 1940.54 1767.5 1934.5 1761.68 1934.5 1754.5Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path629" />
+    <path
+       d="M2009.5 1653C2009.5 1645.54 2015.54 1639.5 2023 1639.5 2030.46 1639.5 2036.5 1645.54 2036.5 1653 2036.5 1660.46 2030.46 1666.5 2023 1666.5 2015.54 1666.5 2009.5 1660.46 2009.5 1653Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path631" />
+    <path
+       d="M1959.5 1703C1959.5 1695.54 1965.54 1689.5 1973 1689.5 1980.46 1689.5 1986.5 1695.54 1986.5 1703 1986.5 1710.46 1980.46 1716.5 1973 1716.5 1965.54 1716.5 1959.5 1710.46 1959.5 1703Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path633" />
+    <path
+       d="M0 0 15.5653 28.8505"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       transform="matrix(-1 0 0 1 1964.07 1712.5)"
+       id="path635" />
+    <path
+       d="M1982.5 1712.5 2017.44 1731.18"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path637" />
+    <path
+       d="M0 0 40.5073 27.5213"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       transform="matrix(-1 0 0 1 2014.01 1662.5)"
+       id="path639" />
+    <path
+       d="M2009.5 1703C2009.5 1695.54 2015.54 1689.5 2023 1689.5 2030.46 1689.5 2036.5 1695.54 2036.5 1703 2036.5 1710.46 2030.46 1716.5 2023 1716.5 2015.54 1716.5 2009.5 1710.46 2009.5 1703Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path641" />
+    <path
+       d="M0 0 0.000360892 23.6374"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       transform="matrix(1 0 0 -1 2022.5 1690.14)"
+       id="path643" />
+    <path
+       d="M2060.5 1757C2060.5 1749.54 2066.54 1743.5 2074 1743.5 2081.46 1743.5 2087.5 1749.54 2087.5 1757 2087.5 1764.46 2081.46 1770.5 2074 1770.5 2066.54 1770.5 2060.5 1764.46 2060.5 1757Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path645" />
+    <path
+       d="M2060.5 1703C2060.5 1695.54 2066.54 1689.5 2074 1689.5 2081.46 1689.5 2087.5 1695.54 2087.5 1703 2087.5 1710.46 2081.46 1716.5 2074 1716.5 2066.54 1716.5 2060.5 1710.46 2060.5 1703Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path647" />
+    <path
+       d="M2074.5 1716.5 2074.5 1743.71"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path649" />
+    <path
+       d="M2074.24 1690.02 2032.5 1662.5"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path651" />
+    <path
+       d="M2004.5 1744.5C2004.5 1737.32 2010.32 1731.5 2017.5 1731.5 2024.68 1731.5 2030.5 1737.32 2030.5 1744.5 2030.5 1751.68 2024.68 1757.5 2017.5 1757.5 2010.32 1757.5 2004.5 1751.68 2004.5 1744.5Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path653" />
+    <path
+       d="M2028.5 1796C2028.5 1788.54 2034.32 1782.5 2041.5 1782.5 2048.68 1782.5 2054.5 1788.54 2054.5 1796 2054.5 1803.46 2048.68 1809.5 2041.5 1809.5 2034.32 1809.5 2028.5 1803.46 2028.5 1796Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path655" />
+    <path
+       d="M2041.11 1782.22 2026.5 1753.5"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path657" />
+    <path
+       d="M1979.5 1795C1979.5 1787.54 1985.32 1781.5 1992.5 1781.5 1999.68 1781.5 2005.5 1787.54 2005.5 1795 2005.5 1802.46 1999.68 1808.5 1992.5 1808.5 1985.32 1808.5 1979.5 1802.46 1979.5 1795Z"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path659" />
+    <path
+       d="M0 0 15.5653 27.701"
+       stroke="#90C73E"
+       stroke-width="6.875"
+       stroke-miterlimit="8"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       transform="matrix(1 0 0 -1 1992.5 1781.2)"
+       id="path661" />
+    <path
+       d="M1860 1594.5C1860 1562.19 1885.3 1536 1916.5 1536 1947.7 1536 1973 1562.19 1973 1594.5 1973 1626.81 1947.7 1653 1916.5 1653 1885.3 1653 1860 1626.81 1860 1594.5Z"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       fill-opacity="0.419608"
+       id="path663" />
+    <g
+       clip-path="url(#clip4)"
+       id="g671">
+      <g
+         clip-path="url(#clip5)"
+         id="g669">
+        <g
+           clip-path="url(#clip6)"
+           id="g667">
+          <path
+             d="M183.469 162.225 156.646 135.402C152.998 131.754 148.062 130.467 143.342 131.325L133.9 121.883C142.269 111.154 147.204 97.4208 147.204 82.8291 147.204 47.4229 118.235 18.4542 82.8291 18.4542 47.4229 18.4542 18.4542 47.4229 18.4542 82.8291 18.4542 118.235 47.4229 147.204 82.8291 147.204 97.4208 147.204 110.94 142.269 121.883 133.9L131.325 143.342C130.467 148.062 131.754 152.998 135.402 156.646L162.225 183.469C165.229 186.473 169.092 187.975 172.954 187.975 176.817 187.975 180.679 186.473 183.683 183.469 189.262 177.46 189.262 168.019 183.469 162.225ZM82.6145 134.115C54.2896 134.115 31.1146 110.94 31.1146 82.6145 31.1146 54.2896 54.2896 31.1146 82.6145 31.1146 110.94 31.1146 134.115 54.2896 134.115 82.6145 134.115 110.94 110.94 134.115 82.6145 134.115Z"
+             transform="matrix(-1 0 0 1.00485 1999 1512)"
+             id="path665" />
+        </g>
+      </g>
+    </g>
+    <path
+       d="M2097 1740 2140 1691.79 2140 1717.93C2209.61 1700.78 2260.7 1644.15 2268.09 1575.93 2276.83 1656.66 2222.38 1731.36 2140 1751.65L2140 1777.79Z"
+       fill="url(#fill7)"
+       fill-rule="evenodd"
+       id="path673" />
+    <path
+       d="M2269 1592.79C2269 1502.18 2191.99 1428.73 2097 1428.73L2097 1395C2191.99 1395 2269 1468.46 2269 1559.07Z"
+       fill="url(#fill8)"
+       fill-rule="evenodd"
+       id="path675" />
+  </g>
+</svg>
