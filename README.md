@@ -17,6 +17,8 @@ This repository demonstrates using an NLP backend to extract fields such as name
 - `ontologies/` — Folder containing the base ontologies and the knowledge graph files.
   - `BaseOntology.owl` and `BaseOntology.properties`
   - `KnowledgeGraph.owl` and `KnowledgeGraph.properties`
+- `modelfiles/` — Folder containing the modelfiles of the used LLMs
+- `evaluation/` — Folder containing JSON files with abstracts and extracted labels.
 - `LICENSE` — Project license.
 - `README.md` — (this file)
 
@@ -29,6 +31,7 @@ This repository demonstrates using an NLP backend to extract fields such as name
   - pandas
 
 Note: The repository uses `codebase.py` for core functionality. That file may require additional packages or API keys depending on the implementation of the extraction backend (for example, a local LLM/OLLAMA client or a cloud API). Inspect `codebase.py` and `config.json` for any additional requirements.
+The LLMs are uploaded to Zenodo and can be found [here]()
 
 ## Suggested setup (Windows PowerShell)
 
