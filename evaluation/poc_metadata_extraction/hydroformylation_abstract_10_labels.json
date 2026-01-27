@@ -1,0 +1,76 @@
+{
+    "abstract": "Atomically dispersed late transition-metal catalysts on supports have demonstrated unexpectedly high activity and selectivity compared to metal clusters, attributed to the unique electronic properties determined by the metal−support interface and the presence of promoters that modify the local environment of the single-atom site. Through cooperativity and synergism, these structures provide a fertile ground for catalyst discovery. Understanding these materials at the atomic scale and how to tune their electronic properties will be key for designing novel catalysts for selective chemistries. Here, we use density functional theory calculations and first-principles microkinetic modeling to unveil extensive mechanistic knowledge about the cooperativity of atomically dispersed Rh−ReOx pairs on the γ-alumina support for the hydroformylation of ethylene to propanal. By considering a number of possible pre-catalyst complexes, we confirm that the most stable one is a Rh gem-dicarbonyl species, Rh(CO)2, which, contrary to the homogeneous Wilkinson complex, assumes a 16-electron square-planar geometry by coordinating to two alumina surface oxygen atoms. We find the weakening of the Rh−CO coordinative bonds with increasing ReOx loading, confirming an earlier experimental work. We develop mechanisms for two competing reactions, ethylene hydroformylation and hydrogenation, and show that they reproduce experimental observations and trends such as reaction kinetics and, most critically, the increase in hydroformylation selectivity in the presence of ReOx. In these mechanisms, the catalyst is activated by the dissociation of one of the two CO ligands of Rh(CO)2 to allow ethylene and H2 coordination, in that order, and we provide evidence that H2 dissociation on Rh is not oxidative. We determine the hydroformylation rate-limiting step and show that it depends on the local environment of Rh: in the absence of ReOx, the hydroformylation is controlled by the acylation step and requires octahedrally coordinated Rh, namely, re-binding of a CO ligand prior to the acylation; in the presence of ReOx, and owing to the weakening of the Rh−CO bonds, the requisite CO coordination prior to the insertion step becomes rate-controlling. We assert that ReOx steers the reaction toward propanal by impeding a critical rearrangement of the Rh ligands that favors the competing reaction, ethylene hydrogenation. KEYWORDS: hydroformylation, density-functional theory, single-atom catalysis, rhodium, heterogeneous, γ-alumina.",
+    "manual-labels": {
+        "catalyst": [
+            "Atomically dispersed late transition-metal catalysts",
+            "ReOx",
+            "atomically dispersed Rh−ReOx pairs on the γ-alumina support",
+            "rhodium"
+        ],
+        "treatment": [],
+        "reaction": [
+            "acylation",
+            "hydroformylation",
+            "hydrogenation"
+        ],
+        "reactant": [
+            "ethylene"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Mechanistic Insights into the Cooperativity of Atomically Dispersed Rh−ReOx Catalysts for Hydroformylation",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "γ-alumina",
+                "ReOx",
+                "Wilkinson complex"
+            ],
+            "chemical_species": [
+                "ethylene",
+                "propanal",
+                "CO",
+                "H2",
+                "Rh(CO)2"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "hydrogenation",
+            "ethylene hydroformylation",
+            "acylation"
+        ],
+        "methods": [
+            "density functional theory calculations",
+            "first-principles microkinetic modeling"
+        ],
+        "performance_metrics": [
+            "activity",
+            "selectivity",
+            "reaction kinetics",
+            "hydroformylation selectivity"
+        ],
+        "structure_property_relations": [
+            "Rh−CO bond weakening with increasing ReOx loading",
+            "dependence of hydroformylation rate-limiting step on the local environment of Rh"
+        ],
+        "mechanistic_insights": [
+            "cooperativity and synergism between atomically dispersed metal sites and supports",
+            "Rh(CO)2 adopts a 16-electron square-planar geometry due to alumina surface oxygen atoms",
+            "H2 dissociation on Rh is not oxidative",
+            "ReOx impedes a critical rearrangement of the Rh ligands that favors ethylene hydrogenation",
+            "hydroformylation rate-limiting step is acylation in the absence of ReOx",
+            "hydroformylation rate-limiting step is CO coordination in the presence of ReOx"
+        ],
+        "contextual_notes": [
+            "The unexpectedly high activity and selectivity of atomically dispersed late transition-metal catalysts compared to metal clusters is attributed to the metal−support interface and promoters.",
+            "The Wilkinson complex is mentioned as a contrasting homogeneous catalyst.",
+            "The mechanisms developed reproduce experimental observations and trends.",
+            "The assertion that ReOx steers the reaction toward propanal is based on mechanistic modeling."
+        ]
+    }
+}

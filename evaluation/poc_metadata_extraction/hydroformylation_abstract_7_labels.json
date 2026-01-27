@@ -1,0 +1,64 @@
+{
+    "abstract": "In the study of heterogeneity of homogeneous processes, eﬀective control of the microenvironment of active sites is a reliable means to improve the selectivity of products. Here, we develop a high-performance Rh- based atomically dispersed catalyst for olefin hydroformylation by controlling the electronic environment and spatial distribution of active metals on the supports, which is achieved through wet impregnation of Rh on ZnO modified with Pi and Co. Various characterizations demonstrate that Co weakens Rh− CO interactions and Pi promotes the formation of atomically dispersed Rh, which thereby improves the selectivity of linear aldehydes in hydroformylation. This strategy of rationally designing the local microenvironment of active metals is important to optimize the catalytic performance. KEYWORDS: atomically dispersed catalysts, microenvironment, hydroformylation, heterogeneous catalysis, rhodium, electronic eﬀect.",
+    "manual-labels": {
+        "catalyst": [
+            "Rh",
+            "Rh on ZnO modified with Pi and Co",
+            "Rh- based atomically dispersed catalyst",
+            "atomically dispersed catalysts",
+            "rhodium"
+        ],
+        "treatment": [],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "olefin"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Control of Microenvironment for Olefin Hydroformylation using Atomically Dispersed Rh Catalyst",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "ZnO",
+                "Rh-based catalyst",
+                "supports"
+            ],
+            "chemical_species": [
+                "olefin",
+                "CO",
+                "linear aldehydes",
+                "Rhodium"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "olefin hydroformylation"
+        ],
+        "methods": [
+            "wet impregnation",
+            "characterizations"
+        ],
+        "performance_metrics": [
+            "selectivity of linear aldehydes"
+        ],
+        "structure_property_relations": [
+            "Co weakens Rh− CO interactions",
+            "Pi promotes the formation of atomically dispersed Rh"
+        ],
+        "mechanistic_insights": [
+            "control of the microenvironment of active sites improves selectivity",
+            "rational design of the local microenvironment of active metals optimizes catalytic performance"
+        ],
+        "contextual_notes": [
+            "The study focuses on heterogeneity of homogeneous processes.",
+            "Pi and Co are used as modifiers for ZnO support.",
+            "The strategy involves controlling the electronic environment and spatial distribution of active metals."
+        ]
+    }
+}

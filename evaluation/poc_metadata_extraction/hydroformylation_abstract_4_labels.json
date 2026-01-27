@@ -1,0 +1,75 @@
+{
+    "abstract": "A bimetallic SiO2-supported RhCo3 cluster catalyst derived from Rh4(CO)12 and Co2(CO)8 by coimpregnation followed by decarbonylation under H2 at 623 K has been probed by atmospheric ethylene hydroformylation at 423 K. The catalytic behavior is consistent with that of RhCo3/SiO2 derived from RhCo3(CO)12. At the same time, the corresponding binary catalysts prepared from inorganic rhodium and cobalt salts exhibit much lower activities than RhCo3/SiO2 and significantly enhanced activities compared to monometallic catalysts. The results suggest that the increase in catalytic activity by combination of rhodium and cobalt is attributed to the bimetallic catalysis by RhCo3 clusters regardless of the synergistic catalysis by monometallic rhodium and cobalt sites.",
+    "manual-labels": {
+        "catalyst": [
+            "RhCo3/SiO2",
+            "bimetallic SiO2-supported RhCo3 cluster catalyst",
+            "bimetallic catalysis",
+            "binary catalysts",
+            "cobalt",
+            "monometallic catalysts",
+            "rhodium"
+        ],
+        "treatment": [
+            "coimpregnation",
+            "decarbonylation"
+        ],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "atmospheric ethylene"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": null,
+            "source_type": null,
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "SiO2",
+                "RhCo3/SiO2",
+                "RhCo3(CO)12",
+                "inorganic rhodium",
+                "cobalt salts"
+            ],
+            "chemical_species": [
+                "Rh",
+                "Co",
+                "CO",
+                "H2",
+                "ethylene",
+                "products"
+            ]
+        },
+        "processes": [
+            "ethylene hydroformylation",
+            "decarbonylation",
+            "bimetallic catalysis",
+            "synergistic catalysis"
+        ],
+        "methods": [
+            "coimpregnation",
+            "probing"
+        ],
+        "performance_metrics": [
+            "catalytic activity",
+            "conversion",
+            "selectivity"
+        ],
+        "structure_property_relations": [],
+        "mechanistic_insights": [
+            "The increase in catalytic activity is attributed to bimetallic catalysis by RhCo3 clusters.",
+            "The catalytic behavior is consistent with that of RhCo3/SiO2 derived from RhCo3(CO)12."
+        ],
+        "contextual_notes": [
+            "The temperature for decarbonylation is 623 K.",
+            "The temperature for ethylene hydroformylation is 423 K.",
+            "Binary catalysts prepared from inorganic rhodium and cobalt salts exhibit lower activities than RhCo3/SiO2.",
+            "Monometallic catalysts exhibit significantly enhanced activities compared to binary catalysts."
+        ]
+    }
+}

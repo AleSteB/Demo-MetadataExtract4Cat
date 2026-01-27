@@ -1,0 +1,66 @@
+{
+    "abstract": "In this work, syngas methanation over Ni-W/TiO2-SiO2 catalyst was studied in a fluidized-bed reactor (FBR) and its performance was compared with a fixed-bed reactor (FIXBR). The effects of main operating variables including feedstock gases space velocity, coke content, bed temperature and sulfur-tolerant stability of 100 h life were investigated. The structure of the catalysts was characterized by XRD, N2 adsorptiondesorption and TEM. It is found that under same space velocity from 5000 h−1 to 25000 h−1 FBR gave a higher CH4 yield, lower coke content, and lower bed temperature than those obtained in FIXBR. Ni-W/TiO2-SiO2 catalyst possessed excellent sulfur-tolerant stability on the feedstock gases less than 500 ppm H2S in FBR. The carbon deposits formed on the spent catalyst were in the form of carbon fibers in FBR, while in the form of dense accumulation distribution appearance in FIXBR.",
+    "manual-labels": {
+        "catalyst": [
+            "Ni-W/TiO2-SiO2"
+        ],
+        "treatment": [],
+        "reaction": [
+            "Ni-W/TiO2-SiO2",
+            "methanation"
+        ],
+        "reactant": [
+            "H2S"
+        ],
+        "characterization": [
+            "N2 adsorptiondesorption",
+            "TEM",
+            "XRD"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Syngas Methanation over Ni-W/TiO2-SiO2 Catalyst in Fluidized-Bed and Fixed-Bed Reactors",
+            "source_type": "scientific article",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Ni-W/TiO2-SiO2 catalyst",
+                "TiO2-SiO2",
+                "carbon fibers",
+                "carbon deposits"
+            ],
+            "chemical_species": [
+                "syngas",
+                "CH4",
+                "H2S"
+            ]
+        },
+        "processes": [
+            "syngas methanation",
+            "carbon deposition"
+        ],
+        "methods": [
+            "XRD",
+            "N2 adsorptiondesorption",
+            "TEM"
+        ],
+        "performance_metrics": [
+            "CH4 yield",
+            "coke content",
+            "bed temperature",
+            "sulfur-tolerant stability"
+        ],
+        "structure_property_relations": [],
+        "mechanistic_insights": [
+            "FBR resulted in carbon deposits in the form of carbon fibers, while FIXBR resulted in dense accumulation distribution appearance of carbon deposits.",
+            "Ni-W/TiO2-SiO2 catalyst exhibited excellent sulfur-tolerant stability on feedstock gases less than 500 ppm H2S in FBR."
+        ],
+        "contextual_notes": [
+            "The study compares the performance of syngas methanation in fluidized-bed reactors (FBR) and fixed-bed reactors (FIXBR).",
+            "Space velocity is an operating variable.",
+            "100 h life refers to the duration of sulfur-tolerant stability testing."
+        ]
+    }
+}

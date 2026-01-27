@@ -1,0 +1,70 @@
+{
+    "abstract": "Rh-based bimetallic catalysts are promising ligand- free heterogeneous catalysts for hydroformylation reactions. It is important this bimetallic promotion for designing highly selective and active heterogenous catalysts. the RhCo bimetallic catalyst was investigated focusing on the promotion eﬀect of Co for the gas- phase hydroformylation of ethene. Adding Co to Rh increased both the catalytic productivity and selectivity to oxygenates. In situ diﬀuse reﬂectance infrared Fourier transform spectroscopy and CO-temperature programmed desorption were used to characterize CO adsorption. The results showed that the addition of Co to Rh changed the CO adsorption modes and strength for the Rh-based catalyst. Modulated CO adsorption strength was important to enhance selectivity. Density functional theory calculations were carried out to reveal the reaction mechanism. A reaction pathway was proposed to clarify the reason for enhanced selectivity on a RhCo bimetallic catalyst and show that the ratio between CO migration and desorption played a great role in this reaction.",
+    "manual-labels": {
+        "catalyst": [
+            "Co",
+            "Rh",
+            "Rh-based bimetallic catalysts",
+            "Rh-based catalyst",
+            "RhCo bimetallic catalyst",
+            "heterogenous catalysts",
+            "ligand- free heterogeneous catalysts"
+        ],
+        "treatment": [],
+        "reaction": [
+            "gas- phase hydroformylation",
+            "hydroformylation"
+        ],
+        "reactant": [
+            "ethene"
+        ],
+        "characterization": [
+            "CO-temperature programmed desorption",
+            "Fourier transform spectroscopy"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Rh-based bimetallic catalysts for hydroformylation reactions",
+            "source_type": "abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Rh-based bimetallic catalysts",
+                "RhCo bimetallic catalyst",
+                "Rh"
+            ],
+            "chemical_species": [
+                "ethene",
+                "CO",
+                "oxygenates"
+            ]
+        },
+        "processes": [
+            "hydroformylation reactions",
+            "gas- phase hydroformylation of ethene"
+        ],
+        "methods": [
+            "in situ diffuse reflectance infrared Fourier transform spectroscopy",
+            "CO-temperature programmed desorption",
+            "Density functional theory calculations"
+        ],
+        "performance_metrics": [
+            "catalytic productivity",
+            "selectivity to oxygenates"
+        ],
+        "structure_property_relations": [
+            "The addition of Co to Rh changed the CO adsorption modes and strength for the Rh-based catalyst.",
+            "Modulated CO adsorption strength was important to enhance selectivity."
+        ],
+        "mechanistic_insights": [
+            "The ratio between CO migration and desorption played a great role in the hydroformylation reaction.",
+            "A reaction pathway was proposed to clarify the reason for enhanced selectivity on a RhCo bimetallic catalyst."
+        ],
+        "contextual_notes": [
+            "Bimetallic promotion is important for designing highly selective and active heterogeneous catalysts (inferred from text).",
+            "The study focuses on the promotion effect of Co on Rh (explicitly stated)."
+        ]
+    }
+}

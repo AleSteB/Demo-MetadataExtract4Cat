@@ -1,0 +1,96 @@
+{
+    "abstract": "The reduction of cobalt and rhodium salts coadsorbed on silica by aqueous NaBH4 at 273 K in Ar allows the synthesis of catalytic systems formed by very small rhodium crystallites (< 4 nm) and cobalt oxide/hydroxide. The presence of an unreduced cobalt species is well documented by TPR and XPS. The cobalt oxide is probably deposited on the rhodium surface, obscuring a large amount of the active metal centers. As can be judged by FT-IR and XRD data the morphology of the system is not modified by thermal treatments in CO and H2. The system resulted inactive for the atmospheric hydroformylation of propene, but actively catalyzed the reaction when a slight pressure (506 kPa) was applied. The high values of chemoselectivity towards hydroformylation (R = 0.75) and regioselectivity to linear aldehydes (S(L) = 96) can be due to the electronic and steric effects of the cobalt oxide layer.",
+    "manual-labels": {
+        "catalyst": [
+            "cobalt oxide",
+            "cobalt oxide/hydroxide",
+            "rhodium crystallites",
+            "rhodium surface"
+        ],
+        "treatment": [
+            "reduction"
+        ],
+        "reaction": [
+            "atmospheric hydroformylation",
+            "hydroformylation"
+        ],
+        "reactant": [
+            "propene"
+        ],
+        "characterization": [
+            "FT-IR",
+            "TPR",
+            "XPS",
+            "XRD"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": null,
+            "source_type": null,
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "silica",
+                "cobalt oxide",
+                "cobalt hydroxide",
+                "rhodium"
+            ],
+            "chemical_species": [
+                "cobalt salts",
+                "sodium borohydride",
+                "NaBH4",
+                "propene",
+                "CO",
+                "H2",
+                "linear aldehydes"
+            ]
+        },
+        "processes": [
+            "reduction",
+            "hydroformylation",
+            "TPR",
+            "XPS",
+            "thermal treatments"
+        ],
+        "methods": [
+            "FT-IR",
+            "XRD"
+        ],
+        "performance_metrics": [
+            {
+                "name": "chemoselectivity",
+                "value": "0.75",
+                "context": "towards hydroformylation"
+            },
+            {
+                "name": "regioselectivity to linear aldehydes",
+                "value": "96",
+                "unit": "S(L)",
+                "context": "null"
+            }
+        ],
+        "structure_property_relations": [
+            {
+                "entity_1": "cobalt oxide layer",
+                "relation": "obscuring",
+                "entity_2": "active metal centers",
+                "context": "on rhodium surface"
+            }
+        ],
+        "mechanistic_insights": [
+            {
+                "insight": "electronic and steric effects of the cobalt oxide layer",
+                "context": "responsible for high chemoselectivity and regioselectivity"
+            }
+        ],
+        "contextual_notes": [
+            "The crystallite size of rhodium is < 4 nm.",
+            "The presence of unreduced cobalt species is documented by TPR and XPS.",
+            "The morphology of the system is not modified by thermal treatments in CO and H2.",
+            "The system was inactive for atmospheric hydroformylation of propene at atmospheric pressure.",
+            "A slight pressure (506 kPa) was applied to activate the hydroformylation reaction."
+        ]
+    }
+}

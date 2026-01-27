@@ -1,0 +1,83 @@
+{
+    "abstract": "Rh-based homogeneous catalysts with phosphine ligands are highly active in hydroformylation reactions. Using DFT calculations, we found a similar electronic eﬀect of inorganic phosphorus in the Rh2P structure. The energy profiles demon- strated that Rh2P would significantly enhance the styrene hydroformylation activity in comparison with Rh, which was further confirmed by experiments. Triphenylphosphine (PPh3) was used as the phosphorus source, and Rh2P supported on silica was prepared by impregnation at a relatively low temperature (550 °C). The turnover frequency (TOF) of styrene hydroformylation was increased to 1496 h−1, which was comparable with some single atom catalysts (SACs). Recycling tests showed a good stability in five runs. Furthermore, HAADF-STEM, XPS, and other characterizations confirmed the synthesis of the Rh2P structure. The promotion eﬀect of P was bifunctional. On the one hand, the doped P separated the surface Rh atoms, which eliminated the surface hollow sites and prevented excessively strong adsorption of the reactants. On the other hand, electrons transferred from Rh to P, causing the surface Rh atoms to be positively charged, which was favorable for hydroformylation reactions. The geometric eﬀects improved the dispersion and the electronic eﬀects changed the rate-determining step from CO insertion to phenylpropionyl hydrogenation, both leading to a higher hydroformylation activity. KEYWORDS: rhodium phosphide, hydroformylation, styrene, density functional theory, Rh2P catalyst.",
+    "manual-labels": {
+        "catalyst": [
+            "Rh",
+            "Rh-based homogeneous catalysts with phosphine ligands",
+            "Rh2P",
+            "Rh2P catalyst",
+            "Rh2P supported on silica",
+            "SACs",
+            "rhodium phosphide",
+            "single atom catalysts"
+        ],
+        "treatment": [
+            "impregnation"
+        ],
+        "reaction": [
+            "hydroformylation",
+            "hydrogenation",
+            "insertion"
+        ],
+        "reactant": [
+            "CO",
+            "phenylpropionyl",
+            "styrene"
+        ],
+        "characterization": [
+            "DFT",
+            "HAADF-STEM",
+            "XPS"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Rh-based homogeneous catalysts with phosphine ligands are highly active in hydroformylation reactions.",
+            "source_type": "abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "silica",
+                "Rh2P",
+                "Rh"
+            ],
+            "chemical_species": [
+                "styrene",
+                "phenylpropionyl hydrogenation",
+                "CO",
+                "phosphine ligands"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "styrene hydroformylation"
+        ],
+        "methods": [
+            "DFT calculations",
+            "HAADF-STEM",
+            "XPS",
+            "impregnation"
+        ],
+        "performance_metrics": [
+            "turnover frequency (TOF)",
+            "recycling tests"
+        ],
+        "structure_property_relations": [
+            "geometric eﬀects improved the dispersion",
+            "electronic eﬀects changed the rate-determining step"
+        ],
+        "mechanistic_insights": [
+            "doped P separated the surface Rh atoms",
+            "electrons transferred from Rh to P",
+            "surface Rh atoms to be positively charged",
+            "rate-determining step changed from CO insertion to phenylpropionyl hydrogenation"
+        ],
+        "contextual_notes": [
+            "The text implies that Rh2P is a catalyst.",
+            "The text implies that the observed activity enhancement is due to a combination of geometric and electronic effects.",
+            "The text suggests that the stability of the catalyst was confirmed through recycling tests.",
+            "Triphenylphosphine (PPh3) is used as a phosphorus source."
+        ]
+    }
+}

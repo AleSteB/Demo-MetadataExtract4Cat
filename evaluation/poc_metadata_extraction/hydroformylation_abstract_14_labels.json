@@ -1,0 +1,70 @@
+{
+    "abstract": "Atomically dispersed late-transition-metal catalysts ex- hibit distinct catalytic reactivity and selectivity compared to metal clusters in many reactions. Realizing the potential benefits of these catalysts requires active site uniformity and control of their local environment. Here, we propose a catalyst synthesis route for manipulating the local environment of atomically dispersed metal-active sites. This was achieved via the targeted deposition of Rh precursors near atomically dispersed ReOx on γ-Al2O3 using electrostatic interactions. CO probe molecule infrared spectroscopy and aberration-corrected scanning transmission electron microscopy suggested that Rh could be preferentially located near a single ReOx species or multiple ReOx species by controlling ReOx loading. Rh−ReOx interactions promoted catalytic reactivity and selectivity for ethylene hydroformylation. Kinetic measurements suggested that ReOx species withdrew charge from Rh, weakening Rh−CO interactions, which promoted the concentration of vacant sites under reaction conditions and in turn catalytic reactivity. This work demonstrates a general synthetic approach for creating atomically dispersed heteroatom species consisting of oxophilic and late-transition metals and the importance of regulating the local environment of atomically dispersed metals for maximizing catalytic performance. KEYWORDS: atomically dispersed catalysts, single atom catalysts, pair site catalysts, hydroformylation, metal−support interactions.",
+    "manual-labels": {
+        "catalyst": [
+            "Atomically dispersed late-transition-metal catalysts",
+            "ReOx",
+            "Rh−ReOx",
+            "atomically dispersed ReOx on γ-Al2O3",
+            "atomically dispersed catalysts",
+            "pair site catalysts",
+            "single atom catalysts"
+        ],
+        "treatment": [],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "ethylene"
+        ],
+        "characterization": [
+            "aberration-corrected scanning transmission electron microscopy",
+            "infrared spectroscopy"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Atomically Dispersed Late-Transition-Metal Catalysts",
+            "source_type": "Abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "γ-Al2O3",
+                "ReOx"
+            ],
+            "chemical_species": [
+                "Rh",
+                "CO",
+                "ethylene",
+                "Re"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "ethylene hydroformylation"
+        ],
+        "methods": [
+            "infrared spectroscopy",
+            "aberration-corrected scanning transmission electron microscopy",
+            "kinetic measurements",
+            "targeted deposition"
+        ],
+        "performance_metrics": [
+            "catalytic reactivity",
+            "catalytic selectivity",
+            "charge withdrawal"
+        ],
+        "structure_property_relations": [
+            "Rh−ReOx interactions promote catalytic reactivity and selectivity for ethylene hydroformylation"
+        ],
+        "mechanistic_insights": [
+            "ReOx species withdrew charge from Rh, weakening Rh−CO interactions, which promoted the concentration of vacant sites under reaction conditions and in turn catalytic reactivity"
+        ],
+        "contextual_notes": [
+            "The abstract implies that atomically dispersed late-transition-metal catalysts exhibit distinct catalytic reactivity and selectivity compared to metal clusters.",
+            "The synthesis route manipulates the local environment of atomically dispersed metal-active sites.",
+            "The abstract suggests a general synthetic approach for creating atomically dispersed heteroatom species consisting of oxophilic and late-transition metals."
+        ]
+    }
+}

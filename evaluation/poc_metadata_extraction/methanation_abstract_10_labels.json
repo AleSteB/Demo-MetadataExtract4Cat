@@ -1,0 +1,98 @@
+{
+    "abstract": "A series of Ni/γ-Al2O3 and 5%X-12%Ni/γ-Al2O3 (X = La, Ce, Pr, Eu & Gd) catalysts was synthesized by using aqueous incipient impregnation method for methanation of carbon dioxide. 5%Pr-12%Niγ-Al2O3 showed the highest CO2 conversion of 98.2% with 100% CH4 selectivity at 300 ℃ for investigated reaction conditions. The catalyst activity was also tested for 48 h which showed the stability of synthesized catalyst for CO2 conversion and CH4 selectivity. The TEM, BET and XRD analysis demonstrated the high metal dispersion, no remarkable effect on textural properties of 5%Pr-12%Niγ-Al2O3 as compared to 12%Niγ-Al2O3 and phases of alumina, nickel and lanthanide series promoters for γ-Al2O3 support, 12%Niγ-Al2O3 and 5%X-12%Niγ- Al2O3 catalysts.",
+    "manual-labels": {
+        "catalyst": [
+            "12%Niγ-Al2O3",
+            "5%Pr-12%Niγ-Al2O3",
+            "5%X-12%Niγ- Al2O3",
+            "5%X-12%Niγ-Al2O3",
+            "La, Ce, Pr, Eu & Gd",
+            "Niγ-Al2O3",
+            "γ-Al2O3"
+        ],
+        "treatment": [
+            "aqueous incipient impregnation"
+        ],
+        "reaction": [
+            "methanation"
+        ],
+        "reactant": [
+            "CO2",
+            "carbon dioxide"
+        ],
+        "characterization": [
+            "BET",
+            "TEM",
+            "XRD"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Synthesis and Evaluation of Ni/γ-Al2O3 and 5%X-12%Ni/γ-Al2O3 Catalysts for CO2 Methanation",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Ni/γ-Al2O3",
+                "5%X-12%Ni/γ-Al2O3",
+                "γ-Al2O3",
+                "La",
+                "Ce",
+                "Pr",
+                "Eu",
+                "Gd",
+                "alumina",
+                "nickel"
+            ],
+            "chemical_species": [
+                "carbon dioxide",
+                "CO2",
+                "methane",
+                "CH4"
+            ]
+        },
+        "processes": [
+            "methanation of carbon dioxide",
+            "CO2 conversion",
+            "CH4 selectivity"
+        ],
+        "methods": [
+            "aqueous incipient impregnation method",
+            "TEM analysis",
+            "BET analysis",
+            "XRD analysis"
+        ],
+        "performance_metrics": [
+            {
+                "metric": "CO2 conversion",
+                "value": "98.2%",
+                "conditions": "300 ℃",
+                "notes": "For 5%Pr-12%Niγ-Al2O3 catalyst"
+            },
+            {
+                "metric": "CH4 selectivity",
+                "value": "100%",
+                "conditions": "300 ℃",
+                "notes": "For 5%Pr-12%Niγ-Al2O3 catalyst"
+            },
+            {
+                "metric": "stability",
+                "value": "48 h",
+                "notes": "Catalyst activity tested for 48 h showing stability for CO2 conversion and CH4 selectivity"
+            }
+        ],
+        "structure_property_relations": [
+            "high metal dispersion",
+            "no remarkable effect on textural properties",
+            "phases of alumina, nickel and lanthanide series promoters"
+        ],
+        "mechanistic_insights": [
+            "lanthanide series promoters for γ-Al2O3 support"
+        ],
+        "contextual_notes": [
+            "The notation '5%X-12%Ni/γ-Al2O3' indicates a catalyst composition where X represents La, Ce, Pr, Eu, or Gd, and the percentages refer to the weight fractions of the respective elements.",
+            "The term 'remarkable effect' is used to describe the textural properties of the catalyst."
+        ]
+    }
+}

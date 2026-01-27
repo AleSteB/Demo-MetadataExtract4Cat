@@ -1,0 +1,133 @@
+{
+    "abstract": "A method for the synthesis of highly crystalline Rh2P nanoparticles on SiO2 support materials and their use as truly heterogeneous single-site catalysts for the hydroformylation of ethylene and propylene is presented. The supported Rh2P nanoparticles were investigated by transmission electron microscopy and by infrared analysis of adsorbed CO. The inﬂuence of feed gas composition and reaction temperature on the activity and selectivity in the hydroformylation reaction was evaluated by using high throughput experimentation as an enabling element; core findings were that beneficial eﬀects on the selectivity were observed at high CO partial pressures and after addition of water to the feed gas. The analytical and performance data of the materials gave evidence that high temperature reduction leading to highly crystalline Rh2P nanoparticles is key to achieving active, selective, and long- term stable catalysts. KEYWORDS: hydroformylation, heterogeneous, rhodium, phosphide, nanoparticles, ethylene.",
+    "manual-labels": {
+        "catalyst": [
+            "Rh2P nanoparticles",
+            "Rh2P nanoparticles on SiO2 support materials",
+            "heterogeneous single-site catalysts",
+            "rhodium"
+        ],
+        "treatment": [
+            "reduction"
+        ],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "ethylene",
+            "ethylene.",
+            "propylene"
+        ],
+        "characterization": [
+            "high throughput experimentation",
+            "infrared analysis of adsorbed CO",
+            "transmission electron microscopy"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Synthesis of Highly Crystalline Rh2P Nanoparticles on SiO2 for Hydroformylation",
+            "source_type": "scientific text",
+            "publication_context": "abstract"
+        },
+        "entities": {
+            "materials": [
+                {
+                    "name": "SiO2",
+                    "roles": [
+                        "support material"
+                    ]
+                },
+                {
+                    "name": "Rh2P",
+                    "roles": [
+                        "nanoparticles",
+                        "catalyst"
+                    ]
+                }
+            ],
+            "chemical_species": [
+                {
+                    "name": "ethylene",
+                    "roles": [
+                        "reactant"
+                    ]
+                },
+                {
+                    "name": "propylene",
+                    "roles": [
+                        "reactant"
+                    ]
+                },
+                {
+                    "name": "CO",
+                    "roles": [
+                        "gas"
+                    ]
+                },
+                {
+                    "name": "water",
+                    "roles": [
+                        "additive"
+                    ]
+                }
+            ]
+        },
+        "processes": [
+            {
+                "name": "hydroformylation",
+                "description": "reaction of ethylene and propylene"
+            },
+            {
+                "name": "high temperature reduction",
+                "description": "process leading to highly crystalline Rh2P nanoparticles"
+            }
+        ],
+        "methods": [
+            {
+                "name": "transmission electron microscopy",
+                "description": "investigation of supported Rh2P nanoparticles"
+            },
+            {
+                "name": "infrared analysis of adsorbed CO",
+                "description": "investigation of supported Rh2P nanoparticles"
+            },
+            {
+                "name": "high throughput experimentation",
+                "description": "evaluation of activity and selectivity"
+            }
+        ],
+        "performance_metrics": [
+            {
+                "name": "activity",
+                "description": "evaluated in hydroformylation reaction"
+            },
+            {
+                "name": "selectivity",
+                "description": "evaluated in hydroformylation reaction"
+            },
+            {
+                "name": "CO partial pressure",
+                "description": "influences selectivity"
+            },
+            {
+                "name": "reaction temperature",
+                "description": "influences activity and selectivity"
+            }
+        ],
+        "structure_property_relations": [
+            {
+                "description": "High crystallinity of Rh2P nanoparticles is key to achieving active, selective, and long-term stable catalysts."
+            }
+        ],
+        "mechanistic_insights": [
+            {
+                "description": "Addition of water to the feed gas has a beneficial effect on selectivity."
+            }
+        ],
+        "contextual_notes": [
+            "The term 'truly heterogeneous single-site catalysts' implies a specific catalytic behavior.",
+            "The 'beneficial effects' on selectivity are inferred from the observation that selectivity improves at high CO partial pressures and with water addition."
+        ]
+    }
+}

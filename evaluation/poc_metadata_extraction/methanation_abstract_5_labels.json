@@ -1,0 +1,81 @@
+{
+    "abstract": "Increasing the low-temperature performance of nickel-based catalysts in syngas methanation is critical but very challenging, because at low temperatures there is high concentration of CO on the catalyst surface, causing formation of nickel carbonyl with metallic Ni and further catalyst deactivation. Herein, we have prepared highly dispersed Ni nanocatalysts by in situ reduction of NiMnAl-layered double hydroxides (NiMnAl-LDHs) and applied them to syngas methanation. The synthesized Ni nanocatalysts maintained the nanosheet structure of the LDHs, in which Ni particles were decorated with MnOy species and embedded in the AlOx nanosheets. It was observed that the Ni nanocatalysts exhibited markedly better low-temperature performance than commercial catalysts in the syngas methanation. At 250 \u000eC, 3.0 MPa and a high weight hourly space velocity (WHSV) of 30,000 mL\u0001g􀀀1\u0001h􀀀1, both the CO conversion and the CH4 selectivity reached 100% over the former, while those over the commercial catalyst were only 14% and 76%, respectively. Furthermore, this NiMnAl catalyst exhibited strong anti-carbon and anti-sintering properties at high temperatures. The enhanced low-temperature performance and high-temperature stability originated from the promotion effect of MnOy and the embedding effect of AlOx in the catalyst.",
+    "manual-labels": {
+        "catalyst": [
+            "AlOx",
+            "AlOx nanosheet",
+            "CH4",
+            "LDH",
+            "MnOy",
+            "Ni nanocatalyst",
+            "NiMnAl catalyst",
+            "NiMnAl-LDHs",
+            "dispersed Ni nanocatalyst",
+            "nickel-based"
+        ],
+        "treatment": [
+            "reduction of NiMnAl-layered double hydroxides"
+        ],
+        "reaction": [
+            "formation of nickel carbonyl",
+            "syngas methanation"
+        ],
+        "reactant": [
+            "CO"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Increasing the low-temperature performance of nickel-based catalysts in syngas methanation",
+            "source_type": "abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "nickel-based catalysts",
+                "NiMnAl-layered double hydroxides (NiMnAl-LDHs)",
+                "Ni nanocatalysts",
+                "commercial catalysts",
+                "AlOx nanosheets",
+                "MnOy species"
+            ],
+            "chemical_species": [
+                "syngas",
+                "CO",
+                "nickel carbonyl",
+                "Ni",
+                "CH4",
+                "methane"
+            ]
+        },
+        "processes": [
+            "syngas methanation",
+            "catalyst deactivation",
+            "reduction"
+        ],
+        "methods": [
+            "in situ reduction",
+            "synthesis"
+        ],
+        "performance_metrics": [
+            "CO conversion",
+            "CH4 selectivity",
+            "weight hourly space velocity (WHSV)"
+        ],
+        "structure_property_relations": [
+            "The nanosheet structure of the LDHs maintained Ni particle dispersion.",
+            "Ni particles were decorated with MnOy species and embedded in the AlOx nanosheets, contributing to enhanced performance."
+        ],
+        "mechanistic_insights": [
+            "High CO concentration on the catalyst surface leads to nickel carbonyl formation and catalyst deactivation at low temperatures.",
+            "MnOy promotes the catalyst.",
+            "AlOx embedding stabilizes the catalyst."
+        ],
+        "contextual_notes": [
+            "The term 'syngas' refers to a mixture of gases, likely containing carbon monoxide and hydrogen.",
+            "The high weight hourly space velocity (WHSV) of 30,000 mL g-1 h-1 indicates a relatively high throughput of syngas through the catalyst bed.",
+            "The 'anti-carbon' and 'anti-sintering' properties suggest resistance to coke formation and particle agglomeration, respectively."
+        ]
+    }
+}

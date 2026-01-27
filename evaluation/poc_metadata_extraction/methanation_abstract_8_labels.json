@@ -1,0 +1,72 @@
+{
+    "abstract": "Ce0.5Zr0.5O2 and γ-Al2O3 supported nickel catalysts were investigated for CO2 adsorption andmethanation using in-situ FTIR spectroscopy. The reaction pathway on Niγ-Al2O3 is similar to that on Ni/Ce0.5Zr0.5O2, only differing in reactive basic sites. CO2 adsorption on mediumbasic sites of Ni/Ce0.5Zr0.5O2 results inmonodentate carbonates. CO2 adsorbed on strong basic sites of Niγ-Al2O3 will not participate in the reaction. It was assumed that monodentate formate derived from monodentate carbonate on medium basic sites, could be hydrogenated more quickly than bidentate formate derived from hydrogen carbonate. Medium basic sites were proposed to enhance CO2 methanation activity.",
+    "manual-labels": {
+        "catalyst": [
+            "Ce0.5Zr0.5O2",
+            "Ni/Ce0.5Zr0.5O2",
+            "Niγ-Al2O3",
+            "γ-Al2O3"
+        ],
+        "treatment": [],
+        "reaction": [
+            "methanation"
+        ],
+        "reactant": [
+            "CO2",
+            "hydrogen carbonate"
+        ],
+        "characterization": [
+            "FTIR spectroscopy"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": null,
+            "source_type": null,
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Ce0.5Zr0.5O2",
+                "γ-Al2O3",
+                "Ni/Ce0.5Zr0.5O2",
+                "Niγ-Al2O3"
+            ],
+            "chemical_species": [
+                "CO2",
+                "CO",
+                "H2",
+                "carbonate",
+                "monodentate carbonate",
+                "bidentate carbonate",
+                "formate",
+                "monodentate formate",
+                "bidentate formate",
+                "hydrogen carbonate"
+            ]
+        },
+        "processes": [
+            "CO2 adsorption",
+            "methanation",
+            "hydrogenation"
+        ],
+        "methods": [
+            "in-situ FTIR spectroscopy"
+        ],
+        "performance_metrics": [
+            "CO2 methanation activity"
+        ],
+        "structure_property_relations": [
+            "Medium basic sites enhance CO2 methanation activity"
+        ],
+        "mechanistic_insights": [
+            "CO2 adsorption on medium basic sites of Ni/Ce0.5Zr0.5O2 results in monodentate carbonates.",
+            "CO2 adsorbed on strong basic sites of Niγ-Al2O3 will not participate in the reaction.",
+            "Monodentate formate derived from monodentate carbonate on medium basic sites, could be hydrogenated more quickly than bidentate formate derived from hydrogen carbonate."
+        ],
+        "contextual_notes": [
+            "The reaction pathway on Niγ-Al2O3 is similar to that on Ni/Ce0.5Zr0.5O2, differing only in reactive basic sites.",
+            "It is assumed that monodentate formate derived from monodentate carbonate on medium basic sites, could be hydrogenated more quickly than bidentate formate derived from hydrogen carbonate."
+        ]
+    }
+}

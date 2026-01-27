@@ -1,0 +1,85 @@
+{
+    "abstract": "The CO2 methanation reaction is a promising approach for the chemical transformation of carbon dioxide into useful fuels or products. The key challenge at present relies on the design and exploration of nonnoble metal catalysts so as to achieve high activity at a low reaction temperature. In this work, we have obtained alkaline-assisted Ni nanocatalysts supported on Mg/Al mixed metal oxides (denoted as Nix/Mg2−xAl-MMO) derived from Ni-Mg-Al hydrotalcite precursors. The catalytic performance toward CO2 methanation was studied in detail, and the best low-temperature reaction activity was obtained over Ni/MgAl-MMO (CO2 conversion: 97.9%; selectivity: 97.5%; 250 °C). By establishing the correlation between the catalytic performance and the alkaline site structure, it is found that the Ni nanoparticles and MgO base sites at the interface serve as dual active centers to cooperatively catalyze CO2 methanation, resulting in low-temperature reaction activity. Moreover, in situ diffuse reflectance Fourier transform infrared spectroscopy (in situ DRIFTS) demonstrates that MgO acts as the active site for CO2 activation to give carbonate/hydrocarbonate species, while Ni provides H-species for further hydrogenation of intermediates. Therefore, this work rationalizes the significant influence of alkaline-assisted Ni nanoparticles on CO2 methanation, which provides a promising heterogeneous catalyst for this reaction.",
+    "manual-labels": {
+        "catalyst": [
+            "CO2 methanation",
+            "MgO",
+            "Ni ",
+            "Ni/MgAl-MMO",
+            "alkaline-assisted Ni nanocatalyst",
+            "alkaline-assisted Ni nanoparticle",
+            "nonnoble metal catalyst"
+        ],
+        "treatment": [],
+        "reaction": [
+            "CO2 methanation",
+            "hydrogenation"
+        ],
+        "reactant": [
+            "CO2",
+            "carbon dioxide"
+        ],
+        "characterization": [
+            "diffuse reflectance Fourier transform infrared spectroscopy",
+            "in situ DRIFTS"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Alkaline-Assisted Ni Nanocatalysts for Low-Temperature CO2 Methanation",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Ni nanocatalysts",
+                "Mg/Al mixed metal oxides",
+                "Ni/MgAl-MMO",
+                "Ni-Mg-Al hydrotalcite",
+                "MgO"
+            ],
+            "chemical_species": [
+                "CO2",
+                "methane",
+                "carbonate",
+                "hydrocarbonate",
+                "H-species"
+            ]
+        },
+        "processes": [
+            "CO2 methanation",
+            "hydrogenation"
+        ],
+        "methods": [
+            "diffuse reflectance Fourier transform infrared spectroscopy (DRIFTS)",
+            "in situ DRIFTS"
+        ],
+        "performance_metrics": [
+            {
+                "metric": "CO2 conversion",
+                "value": "97.9%",
+                "conditions": "250 °C"
+            },
+            {
+                "metric": "selectivity",
+                "value": "97.5%",
+                "conditions": "250 °C"
+            }
+        ],
+        "structure_property_relations": [
+            "correlation between catalytic performance and alkaline site structure",
+            "Ni nanoparticles and MgO base sites at the interface serve as dual active centers"
+        ],
+        "mechanistic_insights": [
+            "MgO acts as the active site for CO2 activation",
+            "Ni provides H-species for further hydrogenation of intermediates",
+            "alkaline-assisted Ni nanoparticles significantly influence CO2 methanation"
+        ],
+        "contextual_notes": [
+            "The term 'useful fuels or products' is a general description of the reaction output and lacks specific details.",
+            "The term 'nonnoble metal catalysts' implies a focus on cost-effectiveness and abundance.",
+            "MgAl-MMO is inferred to be a specific composition of the mixed metal oxide.",
+            "The 'interface' refers to the boundary between Ni nanoparticles and MgO."
+        ]
+    }
+}

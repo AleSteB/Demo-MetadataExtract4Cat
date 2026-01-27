@@ -1,0 +1,80 @@
+{
+    "abstract": "Hydroformylation is an imperative chemical process traditionally catalyzed by homogeneous catalysts. Designing a heterogeneous catalyst with high activity and selectivity in hydroformylation is challenging but essential to allow the convenient separation and recycling of precious catalysts. Here, we report the development of an outstanding catalyst for eﬃcient heterogeneous hydroformylation, RhZn intermetallic nanoparticles. In the hydroformylation of styrene, it shows three frequency (3090 h−1) compared to the benchmark times higher homogeneous Wilkinson’s catalyst (966 h−1), as well as a high chemoselectivity toward aldehyde products. RhZn is active for a variety of olefin substrates and can be recycled without a significant loss of activity. Density functional theory calculations show that the RhZn surfaces reduce the binding strength of reaction intermediates and have lower hydroformylation activation energy barriers compared to pure Rh(111), leading to more favorable reaction energetics on RhZn. The calculations also predict potential catalyst design strategies to achieve high regioselectivity.",
+    "manual-labels": {
+        "catalyst": [
+            "RhZn",
+            "RhZn intermetallic nanoparticles",
+            "Wilkinson’s catalyst",
+            "heterogeneous catalyst",
+            "homogeneous catalysts",
+            "pure Rh(111),"
+        ],
+        "treatment": [],
+        "reaction": [
+            "Hydroformylation",
+            "heterogeneous hydroformylation",
+            "hydroformylation"
+        ],
+        "reactant": [
+            "olefin",
+            "styrene"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Development of RhZn Intermetallic Nanoparticles for Efficient Heterogeneous Hydroformylation",
+            "source_type": "Abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "RhZn intermetallic nanoparticles",
+                "Rh(111)",
+                "styrene",
+                "olefin substrates"
+            ],
+            "chemical_species": [
+                "aldehydes",
+                "reaction intermediates"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "recycling"
+        ],
+        "methods": [
+            "density functional theory calculations"
+        ],
+        "performance_metrics": [
+            {
+                "metric": "frequency",
+                "value": "3090 h−1",
+                "context": "hydroformylation of styrene, RhZn catalyst"
+            },
+            {
+                "metric": "frequency",
+                "value": "966 h−1",
+                "context": "hydroformylation of styrene, Wilkinson’s catalyst (benchmark)"
+            },
+            {
+                "metric": "chemoselectivity",
+                "value": "high",
+                "context": "toward aldehyde products"
+            }
+        ],
+        "structure_property_relations": [
+            "RhZn surfaces reduce the binding strength of reaction intermediates",
+            "RhZn surfaces have lower hydroformylation activation energy barriers compared to pure Rh(111)"
+        ],
+        "mechanistic_insights": [
+            "more favorable reaction energetics on RhZn",
+            "potential catalyst design strategies to achieve high regioselectivity"
+        ],
+        "contextual_notes": [
+            "Wilkinson’s catalyst is a benchmark homogeneous catalyst.",
+            "The calculations predict catalyst design strategies; this is an inference from the text.",
+            "The term 'olefin substrates' is used generically; specific olefins are not mentioned."
+        ]
+    }
+}

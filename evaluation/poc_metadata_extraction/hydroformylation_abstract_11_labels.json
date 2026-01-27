@@ -1,0 +1,75 @@
+{
+    "abstract": "The development of a highly active heterogeneous catalyst for styrene hydroformylation is a major challenge, and we previously found that Rh2P was a good candidate. By doping a second metal of Co, we further improved the activity by 1.7 times, and the highest TOF reached 2563 h−1 on Rh7Co1P4/SiO2. The addition of Co tuned the electronic environment of surface Rh atoms without changing the crystal structure, and the reaction activity showed a volcano relationship with the Co ratio. DFT calculations showed that Co doping decreased the overall activation energy of surface reactions and destabilized H2 adsorption simultaneously. When x ≤ 2 for Rh8−xCoxP4/SiO2 catalysts, surface Rh atoms had positive valence and H2 adsorption was exothermic. Therefore, the hydroformylation rate was mainly determined by surface reaction with a first order of styrene concentration. When x > 2, however, surface Rh atoms were negatively charged and H2 adsorption became thermodynamically unfavorable. The reaction activity was then determined by H2 adsorption and was independent of styrene concentration. We introduced δE, which was the sum of overall activation energy and H2 coadsorption energy with styrene, to predict activity. Moderate addition of Co decreased the value of δE and promoted the activity, while excessive doping would increase δE. KEYWORDS: bimetallic phosphide, hydroformylation, heterogeneous catalyst, styrene, density functional theory.",
+    "manual-labels": {
+        "catalyst": [
+            "Co",
+            "Rh",
+            "Rh2P",
+            "Rh7Co1P4/SiO2",
+            "Rh8−xCoxP4/SiO2",
+            "bimetallic phosphide",
+            "heterogeneous catalyst"
+        ],
+        "treatment": [],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "styrene"
+        ],
+        "characterization": [
+            "DFT"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Development of a Highly Active Heterogeneous Catalyst for Styrene Hydroformylation",
+            "source_type": "abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Rh2P",
+                "Rh7Co1P4/SiO2",
+                "Rh8−xCoxP4/SiO2",
+                "SiO2"
+            ],
+            "chemical_species": [
+                "styrene",
+                "H2",
+                "Co"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "styrene hydroformylation"
+        ],
+        "methods": [
+            "DFT calculations",
+            "doping"
+        ],
+        "performance_metrics": [
+            "TOF (2563 h−1)",
+            "activity (improved by 1.7 times)"
+        ],
+        "structure_property_relations": [
+            "volcano relationship between reaction activity and Co ratio",
+            "surface Rh atoms had positive valence when x ≤ 2",
+            "surface Rh atoms were negatively charged when x > 2"
+        ],
+        "mechanistic_insights": [
+            "Co doping tuned the electronic environment of surface Rh atoms",
+            "Co doping decreased the overall activation energy of surface reactions",
+            "Co doping destabilized H2 adsorption",
+            "hydroformylation rate was mainly determined by surface reaction with a first order of styrene concentration (when x ≤ 2)",
+            "reaction activity was determined by H2 adsorption and was independent of styrene concentration (when x > 2)",
+            "δE (sum of overall activation energy and H2 coadsorption energy with styrene) predicts activity"
+        ],
+        "contextual_notes": [
+            "Rh2P was previously found to be a good candidate for styrene hydroformylation.",
+            "δE is introduced to predict activity, representing the sum of overall activation energy and H2 coadsorption energy with styrene.",
+            "The term 'moderate addition of Co' implies an optimal Co concentration for maximizing activity based on the δE relationship.",
+            "The term 'excessive doping' implies a Co concentration beyond the optimal range, leading to increased δE and reduced activity."
+        ]
+    }
+}

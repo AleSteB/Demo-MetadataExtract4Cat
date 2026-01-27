@@ -1,0 +1,115 @@
+{
+    "abstract": "The conversion/utilization of waste carbon dioxide is seen as a complementary option to the well-known capture, sequestration and storage strategies (CSS) to substantially reduce atmospheric CO2 (environmental concern). This approach is attractive regarding CCS strategies because CO2 can be transformed into a valuable chemical (economic benefit). Among the options available, methane and methanol are important chemicals that could be obtained from CO2 hydrogenation and used for energy production/ storage or as intermediaries to other chemicals. A thermodynamic analysis regarding the hydrogenation of CO2 into CH4 or CH3OH was carried out. The analysis was performed to check the limitations and optimal conditions when converting CO2 from flue gas exhaust streams without previous removal of unnecessary species present in significant amounts (e.g. N2, H2O and O2). The present analysis supports that, from the thermodynamic point of view, the conversion of CO2 into CH4 is favoured in comparison to the CH3OH valorisation strategy, for the considered pressure and temperature ranges.",
+    "manual-labels": {
+        "catalyst": [],
+        "treatment": [],
+        "reaction": [
+            "CO2 hydrogenation",
+            "hydrogenation"
+        ],
+        "reactant": [
+            "CO2",
+            "H2O",
+            "N2",
+            "O2",
+            "carbon dioxide"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Thermodynamic Analysis of CO2 Hydrogenation to Methane and Methanol",
+            "source_type": "Abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                {
+                    "name": "Flue gas",
+                    "role": "Feedstock",
+                    "notes": "Contains CO2, N2, H2O, and O2"
+                }
+            ],
+            "chemical_species": [
+                {
+                    "name": "Carbon dioxide",
+                    "role": "Reactant"
+                },
+                {
+                    "name": "Methane",
+                    "role": "Product"
+                },
+                {
+                    "name": "Methanol",
+                    "role": "Product"
+                },
+                {
+                    "name": "Nitrogen",
+                    "role": "Impurity"
+                },
+                {
+                    "name": "Water",
+                    "role": "Impurity"
+                },
+                {
+                    "name": "Oxygen",
+                    "role": "Impurity"
+                },
+                {
+                    "name": "Hydrogen",
+                    "role": "Reactant"
+                }
+            ]
+        },
+        "processes": [
+            {
+                "name": "CO2 Hydrogenation",
+                "description": "Conversion of CO2 into CH4 and CH3OH",
+                "reactants": [
+                    "Carbon dioxide",
+                    "Hydrogen"
+                ],
+                "products": [
+                    "Methane",
+                    "Methanol"
+                ]
+            },
+            {
+                "name": "Valorisation",
+                "description": "Transformation of CO2 into valuable chemicals",
+                "notes": "Implied process for utilizing CO2"
+            }
+        ],
+        "methods": [
+            {
+                "name": "Thermodynamic analysis",
+                "description": "Assessment of limitations and optimal conditions for CO2 hydrogenation"
+            }
+        ],
+        "performance_metrics": [
+            {
+                "name": "Conversion",
+                "description": "Efficiency of CO2 transformation to CH4 or CH3OH",
+                "notes": "Implied metric assessed by thermodynamic analysis"
+            },
+            {
+                "name": "Selectivity",
+                "description": "Preference for CH4 production over CH3OH production",
+                "notes": "Implied metric based on thermodynamic favorability"
+            }
+        ],
+        "structure_property_relations": [],
+        "mechanistic_insights": [
+            {
+                "description": "Thermodynamic analysis suggests that conversion of CO2 to CH4 is favored compared to CH3OH valorization within the considered pressure and temperature ranges.",
+                "notes": "Based on thermodynamic analysis"
+            }
+        ],
+        "contextual_notes": [
+            "CSS refers to Capture, Sequestration and Storage strategies.",
+            "Methane and methanol can be used for energy production/storage or as intermediates.",
+            "The analysis considers flue gas without prior removal of impurities (N2, H2O, O2).",
+            "The pressure and temperature ranges are not specified."
+        ]
+    }
+}

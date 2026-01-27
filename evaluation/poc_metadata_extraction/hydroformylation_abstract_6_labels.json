@@ -1,0 +1,81 @@
+{
+    "abstract": "This work reported the heterogeneous rhodium oxide catalyst encapsulated within microporous silicalite-1 (S-1) zeolite (Rh2O3@S-1) through epitaxial growth of S-1 seeds pre-anchored with rhodium species. Based on scanning electron microscopy (SEM), transmission electron microscopy (TEM), and X-ray photoelectron spectroscopy (XPS) results, S-1 seeds were successfully covered by the S-1 shell and rhodium oxide was meanwhile well embedded within the zeolitic microchannel. Furthermore, a thicker S-1 shell could be modulated by secondary epitaxial growth of the as-synthesized Rh2O3@S-1 (Rh2O3@ S-1-II). Those catalysts, for the first time, were applied in hydroformylation of terminal olefins, i.e., 1-hexene, 1-octene, 1-decene, and 1-dodecene, and exhibited enhanced regioselectivity compared with the supported Rh2O3/S-1 catalyst. Strikingly, with more abundant and integrated S-1 microchannels, Rh2O3@S-1-II manifested relatively the most competitive regioselectivity in the field of ligand- free rhodium nanoparticle catalysts. Experimental results and spectroscopy investigations revealed that the promoted regioselectivity was the consequence of distinctive product diﬀusion rates endowed by the intrinsically steric hindrance of the S- 1 microchannel around the rhodium oxide.",
+    "manual-labels": {
+        "catalyst": [
+            "Rh2O3@ S-1-II",
+            "Rh2O3@S-1",
+            "Rh2O3@S-1-II",
+            "heterogeneous rhodium oxide catalyst encapsulated within microporous silicalite-1 (S-1) zeolite",
+            "ligand- free rhodium nanoparticle catalysts",
+            "supported Rh2O3/S-1 catalyst"
+        ],
+        "treatment": [],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "1-decene",
+            "1-dodecene",
+            "1-hexene",
+            "1-octene",
+            "terminal olefins"
+        ],
+        "characterization": [
+            "SEM",
+            "TEM",
+            "X-ray photoelectron spectroscopy",
+            "XPS",
+            "scanning electron microscopy",
+            "spectroscopy investigations",
+            "transmission electron microscopy"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Heterogeneous Rhodium Oxide Catalyst Encapsulated within Silicalite-1 Zeolite for Hydroformylation",
+            "source_type": "scientific article",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "silicalite-1 (S-1) zeolite",
+                "rhodium oxide (Rh2O3)",
+                "S-1 seeds",
+                "S-1 shell",
+                "supported Rh2O3/S-1 catalyst"
+            ],
+            "chemical_species": [
+                "1-hexene",
+                "1-octene",
+                "1-decene",
+                "1-dodecene"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "epitaxial growth",
+            "secondary epitaxial growth"
+        ],
+        "methods": [
+            "scanning electron microscopy (SEM)",
+            "transmission electron microscopy (TEM)",
+            "X-ray photoelectron spectroscopy (XPS)",
+            "spectroscopy investigations"
+        ],
+        "performance_metrics": [
+            "regioselectivity",
+            "product diﬀusion rates"
+        ],
+        "structure_property_relations": [
+            "The intrinsically steric hindrance of the S-1 microchannel around the rhodium oxide promotes regioselectivity."
+        ],
+        "mechanistic_insights": [
+            "Promoted regioselectivity is a consequence of distinctive product diﬀusion rates endowed by the intrinsically steric hindrance of the S-1 microchannel around the rhodium oxide."
+        ],
+        "contextual_notes": [
+            "Rh2O3@S-1 represents a catalyst with rhodium oxide encapsulated within silicalite-1 zeolite.",
+            "Rh2O3@S-1-II represents a catalyst with a thicker S-1 shell achieved through secondary epitaxial growth.",
+            "The term 'ligand-free rhodium nanoparticle catalysts' is used to compare the regioselectivity of Rh2O3@S-1-II."
+        ]
+    }
+}

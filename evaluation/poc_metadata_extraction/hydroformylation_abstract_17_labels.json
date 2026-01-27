@@ -1,0 +1,87 @@
+{
+    "abstract": "Catalysts for hydroformylation of ethene were prepared by grafting Rh into nests of  SiOZn−OH or  SiOCo−OH species prepared in dealuminated BEA zeolite. X-ray absorption spectra and infrared spectra of adsorbed CO were used to characterize the dispersion of Rh. The Rh dispersion was found to increase markedly with increasing M/Rh (M = Zn or Co) ratio; further increases in Rh dispersion occurred upon use for ethene hydroformylation catalysis. The turnover frequency for ethene hydroformylation measured for a fixed set of reaction conditions increased with the fraction of atomically dispersed Rh. The ethene hydroformylation activity is 15.5-fold higher for M = Co than for M = Zn, whereas the propanal selectivity is slightly greater for the latter catalyst. The activity of the Co-containing catalyst exceeds that of all previously reported Rh- containing bimetallic catalysts. The rates of ethene hydroformylation and ethene hydrogenation exhibit positive reaction orders in ethene and hydrogen but negative orders in carbon monoxide. In situ IR spectroscopy and the kinetics of the catalytic reactions suggest that ethene hydroformylation is mainly catalyzed by atomically dispersed Rh that is influenced by Rh−M interactions, whereas ethene hydrogenation is mainly catalyzed by Rh nanoclusters. In situ IR spectroscopy also indicates that the ethene hydroformylation is rate limited by formation of propionyl groups and by their hydrogenation, a conclusion supported by the measured H/D kinetic isotope effect. This study presents a novel method for creating highly active Rh-containing bimetallic sites for ethene hydroformylation and provides new insights into the mechanism and kinetics of this process.",
+    "manual-labels": {
+        "catalyst": [
+            "Co-containing catalyst",
+            "M = Co",
+            "M = Zn",
+            "Rh",
+            "Rh nanoclusters",
+            "Rh- containing bimetallic catalysts",
+            "Rh-containing bimetallic sites",
+            "atomically dispersed Rh",
+            "dealuminated BEA zeolite"
+        ],
+        "treatment": [],
+        "reaction": [
+            "hydroformylation",
+            "hydrogenation"
+        ],
+        "reactant": [
+            "carbon monoxide",
+            "ethene",
+            "hydrogen"
+        ],
+        "characterization": [
+            "In situ IR spectroscopy",
+            "X-ray absorption spectra",
+            "infrared spectra of adsorbed CO"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Catalysts for hydroformylation of ethene",
+            "source_type": "scientific text",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "SiOZn−OH",
+                "SiOCo−OH",
+                "BEA zeolite",
+                "Rh",
+                "Rh-containing bimetallic catalysts",
+                "Rh nanoclusters"
+            ],
+            "chemical_species": [
+                "ethene",
+                "hydrogen",
+                "carbon monoxide",
+                "propanal",
+                "propionyl groups"
+            ]
+        },
+        "processes": [
+            "hydroformylation of ethene",
+            "ethene hydrogenation"
+        ],
+        "methods": [
+            "grafting",
+            "X-ray absorption spectra",
+            "infrared spectra of adsorbed CO",
+            "in situ IR spectroscopy",
+            "kinetic isotope effect measurements"
+        ],
+        "performance_metrics": [
+            "turnover frequency",
+            "activity",
+            "propanal selectivity",
+            "reaction orders"
+        ],
+        "structure_property_relations": [
+            "Rh dispersion increases with increasing M/Rh ratio (M = Zn or Co)",
+            "Turnover frequency for ethene hydroformylation increases with the fraction of atomically dispersed Rh"
+        ],
+        "mechanistic_insights": [
+            "ethene hydroformylation is mainly catalyzed by atomically dispersed Rh influenced by Rh−M interactions",
+            "ethene hydrogenation is mainly catalyzed by Rh nanoclusters",
+            "ethene hydroformylation is rate limited by formation of propionyl groups and their hydrogenation"
+        ],
+        "contextual_notes": [
+            "The M/Rh ratio refers to the ratio of Zn or Co to Rh.",
+            "The activity of the Co-containing catalyst exceeds that of all previously reported Rh-containing bimetallic catalysts.",
+            "The rates of ethene hydroformylation and ethene hydrogenation exhibit positive reaction orders in ethene and hydrogen but negative orders in carbon monoxide, indicating a dependence on reactant concentrations and CO availability.",
+            "The kinetic isotope effect supports the rate-limiting step of propionyl group formation and hydrogenation."
+        ]
+    }
+}

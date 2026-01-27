@@ -1,0 +1,142 @@
+{
+    "abstract": "Selective CO methanation as a strategy for CO removal in fuel processing applications was investigated over Ru-based catalysts. Ru metal loading and crystallite size were shown to affect catalyst activity and selectivity. Even operating at a gas-hourly-space-velocity as high as 13,500 h\u00021, a 3% Ru/Al2O3 catalyst with a 34.2 nm crystallite was shown to be capable of reducing CO in a reformate to less than 100 ppm over a wide temperature range from 240 to 280 8C, while keeping hydrogen consumption below 10%.We present the effects of metal loading, preparation method, and crystallite size on performance for Ru-based catalysts in the selective methanation of CO in the presence of H2 and CO2.",
+    "manual-labels": {
+        "catalyst": [
+            "Ru",
+            "Ru-based",
+            "Ru-based ",
+            "Ru/Al2O3"
+        ],
+        "treatment": [],
+        "reaction": [
+            "methanation"
+        ],
+        "reactant": [
+            "CO",
+            "CO2",
+            "H2",
+            "hydrogen"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Selective CO Methanation for CO Removal in Fuel Processing Applications",
+            "source_type": "abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                {
+                    "name": "Ru-based catalysts",
+                    "roles": [
+                        "catalyst"
+                    ]
+                },
+                {
+                    "name": "Al2O3",
+                    "roles": [
+                        "support"
+                    ]
+                }
+            ],
+            "chemical_species": [
+                {
+                    "name": "CO",
+                    "roles": [
+                        "reactant"
+                    ]
+                },
+                {
+                    "name": "CH4",
+                    "roles": [
+                        "product"
+                    ]
+                },
+                {
+                    "name": "H2",
+                    "roles": [
+                        "reactant",
+                        "consumable"
+                    ]
+                },
+                {
+                    "name": "CO2",
+                    "roles": [
+                        "reactant"
+                    ]
+                },
+                {
+                    "name": "reformate",
+                    "roles": [
+                        "feedstock"
+                    ]
+                }
+            ]
+        },
+        "processes": [
+            {
+                "name": "selective CO methanation",
+                "description": "CO methanation in the presence of H2 and CO2",
+                "parameters": {
+                    "gas_hourly_space_velocity": "13,500 h-1"
+                }
+            }
+        ],
+        "methods": [
+            {
+                "name": "catalyst preparation",
+                "description": "Preparation method affects catalyst performance"
+            }
+        ],
+        "performance_metrics": [
+            {
+                "name": "CO reduction",
+                "value": "< 100 ppm",
+                "conditions": {
+                    "temperature": "240-280 °C"
+                }
+            },
+            {
+                "name": "hydrogen consumption",
+                "value": "< 10%"
+            },
+            {
+                "name": "conversion",
+                "description": "Implied by CO reduction to < 100 ppm"
+            },
+            {
+                "name": "selectivity",
+                "description": "Implied by selective methanation"
+            }
+        ],
+        "structure_property_relations": [
+            {
+                "property": "catalyst activity",
+                "structural_feature": "Ru metal loading"
+            },
+            {
+                "property": "catalyst selectivity",
+                "structural_feature": "Ru metal loading"
+            },
+            {
+                "property": "catalyst activity",
+                "structural_feature": "crystallite size"
+            },
+            {
+                "property": "catalyst selectivity",
+                "structural_feature": "crystallite size"
+            }
+        ],
+        "mechanistic_insights": [
+            {
+                "description": "Ru metal loading and crystallite size affect catalyst activity and selectivity."
+            }
+        ],
+        "contextual_notes": [
+            "The term 'reformate' is used as a feedstock containing CO.",
+            "The operating conditions (temperature, gas-hourly-space-velocity) are important for performance.",
+            "The crystallite size of Ru is 34.2 nm for the 3% Ru/Al2O3 catalyst."
+        ]
+    }
+}

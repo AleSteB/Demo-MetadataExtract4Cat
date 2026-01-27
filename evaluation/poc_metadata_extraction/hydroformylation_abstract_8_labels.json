@@ -1,0 +1,80 @@
+{
+    "abstract": "Rh2P nanoparticles (NPs) have been identified as suitable mimics of [RhI(Ph3P)3]+, the benchmark of homogeneous catalysts in liquid-phase hydroformylation. For this reason, a fitted synthetic strategy is required to develop catalysts based exclusively on Rh2P NPs. To attain this, two synthetic pathways have been devised. In the first one, two separate sources of Rh and P were used. In the second one, the Wilkinson complex was employed as a unique source of Rh and P to probe the positive inﬂuence of the well-defined molecular organization on the preparation of dispersed and controlled Rh2P nanoparticles, stabilized by carbon patches formed during the pyrolysis treatment from PPh3. In addition, metallic Rh nanoparticles were also synthesized to be used as reference. All catalysts have been compared by means of: transmission electron microscopy, X- ray diﬀraction, and X-ray adsorption spectroscopy. The application of XAS to the study of Rh2P NPs is unusual and has been essential in the discussion of the results. Starting with a well-defined metal precursor leads to the exclusive formation of Rh2P NPs with excellent catalytic activity for the liquid-phase hydroformylation. The role of P is to modulate the particle size and the electronic configuration of Rh species, resulting in the improvement of the catalytic performance and the obtention of turnover frequencies of 5236 h−1 at 60 °C and 17,788 h−1 at 100 °C. KEYWORDS: Rh2P nanoparticles, heterogeneous catalysis, liquid-phase hydroformylation, XAS characterization, HRTEM.",
+    "manual-labels": {
+        "catalyst": [
+            "Rh2P NPs",
+            "Rh2P nanoparticles",
+            "[RhI(Ph3P)3]+",
+            "homogeneous catalysts"
+        ],
+        "treatment": [
+            "pyrolysis"
+        ],
+        "reaction": [
+            "liquid-phase hydroformylation"
+        ],
+        "reactant": [],
+        "characterization": [
+            "HRTEM",
+            "X- ray diﬀraction",
+            "X-ray adsorption spectroscopy",
+            "XAS",
+            "transmission electron microscopy"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Rh2P Nanoparticles as Hydroformylation Catalysts",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Rh2P nanoparticles",
+                "metallic Rh nanoparticles",
+                "carbon patches",
+                "Wilkinson complex",
+                "PPh3"
+            ],
+            "chemical_species": [
+                "RhI(Ph3P)3+",
+                "hydroformylation"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "pyrolysis treatment"
+        ],
+        "methods": [
+            "transmission electron microscopy",
+            "X-ray diffraction",
+            "X-ray adsorption spectroscopy",
+            "XAS characterization",
+            "HRTEM"
+        ],
+        "performance_metrics": [
+            {
+                "metric": "turnover frequency",
+                "value": "5236 h−1",
+                "conditions": "60 °C"
+            },
+            {
+                "metric": "turnover frequency",
+                "value": "17788 h−1",
+                "conditions": "100 °C"
+            }
+        ],
+        "structure_property_relations": [
+            "P modulates the particle size and the electronic configuration of Rh species, resulting in improved catalytic performance"
+        ],
+        "mechanistic_insights": [
+            "Rh2P nanoparticles mimic [RhI(Ph3P)3]+",
+            "Carbon patches stabilize Rh2P nanoparticles"
+        ],
+        "contextual_notes": [
+            "The Wilkinson complex was used as a source of both Rh and P to investigate the influence of molecular organization on nanoparticle formation.",
+            "The use of XAS to study Rh2P NPs is noted as unusual but essential for interpreting the results.",
+            "Starting with a well-defined metal precursor leads to the exclusive formation of Rh2P NPs with excellent catalytic activity."
+        ]
+    }
+}

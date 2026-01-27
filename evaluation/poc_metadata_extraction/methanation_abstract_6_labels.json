@@ -1,0 +1,81 @@
+{
+    "abstract": "The successful application of a microchannel reactor to reduce the CO content by methanation in a model gas mixture containing CO, CO2, O2 and H2 can be shown. Microchannels coated with a Ru/SiO2 and a Ru/Al2O3 catalyst were used at standard residence times of about 300 ms. The methanation allowed to remove CO almost completely from the gas flow at a temperature of 300 8C using a Ru/SiO2 catalyst. Although oxygen was added to the feed, the CH4-selectivity was still 95% at temperatures of 350 8C using the Ru/SiO2 catalyst. It can be shown, that the CO conversion is higher at temperatures between 140 and 200 8C under oxidizing conditions because CO can be converted to CO2. For temperatures from 200 to 320 8C the amount of oxidized H2 increases more than the amount of oxidized CO and consumes most of the O2. In parallel, CO methanation is increasing temporarily up to 250 8C with increasing temperature maybe due to formation of Run+ sites so that the CH4 space time yield by CO methanation is also higher than that by CO2 methanation. At temperatures between 250 and 300 8C a local minimum in methane formation from CO methanation is determined which might be attributed to a considerable decrease in Run+ sites by oxygen consumption. The CH4 space time yield by CO methanation clearly decreases with H2O co-feed compared to the same conditions but without water over the reaction temperature range examined. If CO (in a mixture of CO and CO2) has to be converted over a Ru/SiO2-catalyst by methanation a sufficient amount of O2 has to be added and temperature has to be controlled precisely. Because of the inner dimensions and the enhanced heat transfer coefficients of the microchannel reactor the latter demand can be met very easily. Temperature ranges can be controlled precisely, which is important to maximize the ratio of CH4 space time yield by CO to CO2 methanation. The experiments demonstrate that the microchannel reactor is an excellent tool for studying the reaction network of methanation of CO in presence of oxygen, CO2 and hydrogen without heat transfer limitation.",
+    "manual-labels": {
+        "catalyst": [
+            "Ru/Al2O3",
+            "Ru/SiO2"
+        ],
+        "treatment": [],
+        "reaction": [
+            "methanation"
+        ],
+        "reactant": [
+            "CO",
+            "CO2",
+            "H2",
+            "H2O",
+            "O2",
+            "hydrogen",
+            "oxygen"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Microchannel Reactor for CO Methanation",
+            "source_type": "scientific text",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Ru/SiO2",
+                "Ru/Al2O3",
+                "SiO2",
+                "Al2O3"
+            ],
+            "chemical_species": [
+                "CO",
+                "CO2",
+                "O2",
+                "H2",
+                "CH4",
+                "H2O"
+            ]
+        },
+        "processes": [
+            "methanation",
+            "CO conversion",
+            "CO2 methanation",
+            "oxidation"
+        ],
+        "methods": [
+            "microchannel reactor",
+            "in situ methods (implied)",
+            "operando methods (implied)"
+        ],
+        "performance_metrics": [
+            "CO conversion",
+            "CH4-selectivity",
+            "space time yield",
+            "temperature",
+            "residence time"
+        ],
+        "structure_property_relations": [
+            "Ru/SiO2 catalyst shows high CH4-selectivity",
+            "Run+ sites influence CH4 space time yield"
+        ],
+        "mechanistic_insights": [
+            "CO conversion to CO2 under oxidizing conditions",
+            "Oxidation of H2 increases more than CO between 200 and 320 8C",
+            "Temporary increase in CO methanation up to 250 8C due to Run+ sites",
+            "Local minimum in methane formation between 250 and 300 8C due to oxygen consumption",
+            "H2O co-feed decreases CH4 space time yield"
+        ],
+        "contextual_notes": [
+            "Standard residence times are approximately 300 ms.",
+            "Run+ sites are inferred to be active sites for CO methanation.",
+            "The microchannel reactor's dimensions and heat transfer coefficients facilitate precise temperature control.",
+            "The experiments demonstrate the reaction network of methanation of CO in presence of oxygen, CO2 and hydrogen without heat transfer limitation."
+        ]
+    }
+}

@@ -1,0 +1,79 @@
+{
+    "abstract": "Metal-catalysed reactions are often hypothesized to proceed on bifunctional active sites, whereby colocalized reactive species facilitate distinct elementary steps in a catalytic cycle 1–8. Bifunctional active sites have been established on homogeneous binuclear organometallic catalysts 9–11. Empirical evidence exists for bifunctional active sites on supported metal catalysts, for example, at metal–oxide support interfaces 2,6,7,12. However, elucidating bifunctional reaction mechanisms on supported metal catalysts is challenging due to the distribution of potential active-site structures, their dynamic reconstruction and required non-mean-field kinetic descriptions 7,12,13. We overcome these limitations by synthesizing supported, atomically dispersed rhodium–tungsten oxide (Rh-WOx) pair site catalysts. The relative simplicity of the pair site structure and sufficient description by mean-field modelling enable correlation of the experimental kinetics with first principles-based microkinetic simulations. The Rh-WOx pair sites catalyse ethylene hydroformylation through a bifunctional mechanism involving Rh-assisted WOx reduction, transfer of ethylene from WOx to Rh and H2 dissociation at the Rh-WOx interface. The pair sites exhibited >95% selectivity at a product formation rate of 0.1 gpropanal cm−3 h−1 in gas-phase ethylene hydroformylation. Our results demonstrate that oxide-supported pair sites can enable bifunctional reaction mechanisms with high activity and selectivity for reactions that are performed in industry using homogeneous catalysts.",
+    "manual-labels": {
+        "catalyst": [
+            "Rh-WOx",
+            "Rh-WOx pair sites",
+            "homogeneous binuclear organometallic catalysts",
+            "homogeneous catalysts",
+            "metal–oxide support interfaces",
+            "oxide-supported pair sites",
+            "supported metal catalysts",
+            "supported, atomically dispersed rhodium–tungsten oxide"
+        ],
+        "treatment": [],
+        "reaction": [
+            "Metal-catalysed reactions",
+            "dissociation",
+            "hydroformylation",
+            "reduction"
+        ],
+        "reactant": [
+            "H2",
+            "ethylene",
+            "gas-phase ethylene"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Bifunctional Reaction Mechanisms on Supported Metal Catalysts",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "homogeneous binuclear organometallic catalysts",
+                "supported metal catalysts",
+                "metal–oxide support interfaces",
+                "Rhodium–tungsten oxide (Rh-WOx) pair site catalysts",
+                "oxide-supported pair sites"
+            ],
+            "chemical_species": [
+                "ethylene",
+                "hydrogen (H2)",
+                "propanal"
+            ]
+        },
+        "processes": [
+            "ethylene hydroformylation",
+            "WOx reduction",
+            "H2 dissociation"
+        ],
+        "methods": [
+            "mean-field modelling",
+            "first principles-based microkinetic simulations",
+            "gas-phase ethylene hydroformylation"
+        ],
+        "performance_metrics": [
+            ">95% selectivity",
+            "0.1 gpropanal cm−3 h−1 product formation rate"
+        ],
+        "structure_property_relations": [
+            "correlation of experimental kinetics with first principles-based microkinetic simulations",
+            "Rh-assisted WOx reduction, transfer of ethylene from WOx to Rh and H2 dissociation at the Rh-WOx interface"
+        ],
+        "mechanistic_insights": [
+            "bifunctional active sites facilitate distinct elementary steps in a catalytic cycle",
+            "bifunctional reaction mechanisms on supported metal catalysts",
+            "pair site structure enables bifunctional reaction mechanisms"
+        ],
+        "contextual_notes": [
+            "The abstract hypothesizes that metal-catalyzed reactions proceed on bifunctional active sites.",
+            "Bifunctional active sites have been established on homogeneous binuclear organometallic catalysts.",
+            "Elucidating bifunctional reaction mechanisms on supported metal catalysts is challenging due to the distribution of potential active-site structures, their dynamic reconstruction and required non-mean-field kinetic descriptions.",
+            "The relative simplicity of the pair site structure and sufficient description by mean-field modelling enable correlation of the experimental kinetics with first principles-based microkinetic simulations.",
+            "The Rh-WOx pair sites catalyse ethylene hydroformylation through a bifunctional mechanism involving Rh-assisted WOx reduction, transfer of ethylene from WOx to Rh and H2 dissociation at the Rh-WOx interface."
+        ]
+    }
+}

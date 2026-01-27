@@ -1,0 +1,104 @@
+{
+    "abstract": "During the last decade, Substitute Natural Gas (SNG) produced from coal, biomass or other carbonaceous materials has re-emerged and gained considerable attention in some parts of the world where NG or shale gas is not readily available. This process often involves partial oxidation or gasification of the carboncontaining materials to synthesis gas, which subsequently goes through a high temperature methanation step to produce SNG. There are several critical requirements on the methanation catalysts. They need to be sufficiently active at low temperatures, resistant against sintering at high temperatures, and are resistant to other deactivation phenomena, for example gum and carbonyl formation. This contribution illustrates how catalysts are tested for high temperature methanation, taking into account these challenges, in order to allow for more competitive and flexible plant design",
+    "manual-labels": {
+        "catalyst": [],
+        "treatment": [],
+        "reaction": [
+            "carbonyl formation",
+            "gasification",
+            "methanation",
+            "partial oxidation"
+        ],
+        "reactant": [],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Testing of Catalysts for High Temperature Methanation of Substitute Natural Gas",
+            "source_type": "scientific text",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                {
+                    "name": "Substitute Natural Gas (SNG)",
+                    "role": "product"
+                },
+                {
+                    "name": "coal",
+                    "role": "carbonaceous material"
+                },
+                {
+                    "name": "biomass",
+                    "role": "carbonaceous material"
+                },
+                {
+                    "name": "carbonaceous materials",
+                    "role": "reactant"
+                }
+            ],
+            "chemical_species": [
+                {
+                    "name": "synthesis gas",
+                    "role": "intermediate"
+                },
+                {
+                    "name": "methane",
+                    "role": "product"
+                },
+                {
+                    "name": "gum",
+                    "role": "deactivator"
+                },
+                {
+                    "name": "carbonyl",
+                    "role": "deactivator"
+                }
+            ]
+        },
+        "processes": [
+            {
+                "name": "partial oxidation",
+                "description": "process to convert carbonaceous materials to synthesis gas"
+            },
+            {
+                "name": "gasification",
+                "description": "process to convert carbonaceous materials to synthesis gas"
+            },
+            {
+                "name": "methanation",
+                "description": "high temperature reaction to produce SNG from synthesis gas"
+            }
+        ],
+        "methods": [
+            {
+                "name": "catalyst testing",
+                "description": "evaluation of methanation catalysts for high temperature applications"
+            }
+        ],
+        "performance_metrics": [
+            {
+                "name": "activity",
+                "description": "catalyst activity at low temperatures"
+            },
+            {
+                "name": "sintering resistance",
+                "description": "resistance to sintering at high temperatures"
+            },
+            {
+                "name": "deactivation resistance",
+                "description": "resistance to deactivation phenomena like gum and carbonyl formation"
+            }
+        ],
+        "structure_property_relations": [],
+        "mechanistic_insights": [
+            {
+                "description": "Catalyst deactivation is influenced by gum and carbonyl formation."
+            }
+        ],
+        "contextual_notes": [
+            "SNG production involves multiple steps: partial oxidation/gasification followed by methanation.",
+            "The text implies that the availability of natural gas and shale gas is a factor driving the renewed interest in SNG production."
+        ]
+    }
+}

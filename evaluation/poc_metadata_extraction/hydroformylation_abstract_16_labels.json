@@ -1,0 +1,128 @@
+{
+    "abstract": "Unprecedented bimetallic cobalt–rhodium layered hydrotalcite-type materials (CoRh-HT) were successfully prepared and used as potential catalysts for highly selective hydroformylation of alkenes to aldehydes. This is the first report on hydroformylation studied using a Co–Rh-based heterogeneous catalyst that contains cobalt present in the Co2+ and Co3+ oxidation states and rhodium present as an Rh3+ ion in the framework. Presence of Rh3+ along with Co2+ and Co3+ in the layered framework was confirmed based on various physicochemical studies such as HRTEM, powder X-ray diffraction, and X-ray photoelectron spectroscopy.",
+    "manual-labels": {
+        "catalyst": [
+            "CoRh-HT",
+            "Co–Rh-based heterogeneous catalyst",
+            "bimetallic cobalt–rhodium layered hydrotalcite-type materials"
+        ],
+        "treatment": [],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "alkenes"
+        ],
+        "characterization": [
+            "HRTEM",
+            "X-ray photoelectron spectroscopy",
+            "powder X-ray diffraction"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Unprecedented bimetallic cobalt–rhodium layered hydrotalcite-type materials (CoRh-HT) as catalysts for hydroformylation",
+            "source_type": "abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                {
+                    "name": "CoRh-HT",
+                    "roles": [
+                        "catalyst",
+                        "material"
+                    ],
+                    "type": "layered hydrotalcite-type material"
+                },
+                {
+                    "name": "hydrotalcite",
+                    "roles": [
+                        "material"
+                    ],
+                    "type": "layered material"
+                }
+            ],
+            "chemical_species": [
+                {
+                    "name": "cobalt",
+                    "roles": [
+                        "component"
+                    ],
+                    "oxidation_state": "Co2+"
+                },
+                {
+                    "name": "cobalt",
+                    "roles": [
+                        "component"
+                    ],
+                    "oxidation_state": "Co3+"
+                },
+                {
+                    "name": "rhodium",
+                    "roles": [
+                        "component"
+                    ],
+                    "oxidation_state": "Rh3+"
+                },
+                {
+                    "name": "alkenes",
+                    "roles": [
+                        "reactant"
+                    ]
+                },
+                {
+                    "name": "aldehydes",
+                    "roles": [
+                        "product"
+                    ]
+                }
+            ]
+        },
+        "processes": [
+            {
+                "name": "hydroformylation",
+                "description": "highly selective hydroformylation of alkenes to aldehydes",
+                "reactants": [
+                    "alkenes"
+                ],
+                "products": [
+                    "aldehydes"
+                ]
+            }
+        ],
+        "methods": [
+            {
+                "name": "HRTEM",
+                "description": "High-Resolution Transmission Electron Microscopy",
+                "type": "physicochemical study"
+            },
+            {
+                "name": "powder X-ray diffraction",
+                "type": "physicochemical study"
+            },
+            {
+                "name": "X-ray photoelectron spectroscopy",
+                "type": "physicochemical study"
+            }
+        ],
+        "performance_metrics": [
+            {
+                "name": "selectivity",
+                "description": "highly selective",
+                "value": null
+            }
+        ],
+        "structure_property_relations": [],
+        "mechanistic_insights": [
+            {
+                "description": "Presence of Rh3+ along with Co2+ and Co3+ in the layered framework contributes to catalytic activity.",
+                "contextual_notes": "Inferred from the statement that the materials were used as catalysts and the presence of specific oxidation states was confirmed."
+            }
+        ],
+        "contextual_notes": [
+            "This is the first report on hydroformylation studied using a Co–Rh-based heterogeneous catalyst.",
+            "The oxidation states of cobalt and rhodium were confirmed through physicochemical studies."
+        ]
+    }
+}

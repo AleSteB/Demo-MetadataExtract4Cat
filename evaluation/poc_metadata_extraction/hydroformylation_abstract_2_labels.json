@@ -1,0 +1,88 @@
+{
+    "abstract": "Ethylene hydroformylation and carbon monoxide hydrogenation (leading to methanol and C2-oxygenates) over Rh/SiO2 catalysts share several important common mechanistic features, namely, CO insertion and metal-carbon (acyl or alkyl) bond hydrogenation. However, these processes are differentiated in that the CO hydrogenation also requires an initial CO dissociation before catalysis can proceed. In this study, the catalytic response to changes in particle size and to the addition of metal additives was studied to elucidate the differences in the two processes. In the hydroformylation process, both hydroformylation and hydrogenation of ethylene occurred concurrently. The desirable hydroformylation was enhanced over fine Rh particles with maximum activity observed at a particle diameter of 3.5 nm and hydrogenation was favored over large particles. CO hydrogenation was favored by larger particles. These results suggest that hydroformylation occurs at the edge and corner Rh sites, but that the key step in CO hydrogenation is different from that in hydroformylation and occurs on the surface. The addition of group II-VIII metal oxides, such as MoO3, Sc2O3, TiO2, V2O5, and Mn2O3, which are expected to enhance CO dissociation, leads to increased rates in CO hydrogenation, but only served to slow the hydroformylation process slightly without any effect on the selectivity. Similar comparisons using basic metals, such as the alkali and alkaline earths, which should enhance selectivity for insertion of CO over hydrogenation, increased the selectivity for the hydroformylation over hydrogenation as expected, although catalytic activity was reduced. Similarly, the selectivity toward organic oxygenates (a reflection of the degree of CO insertion) in CO hydrogenation was also increased.",
+    "manual-labels": {
+        "catalyst": [
+            "Mn2O3",
+            "MoO3",
+            "Rh particles",
+            "Rh/SiO2 catalysts",
+            "Sc2O3",
+            "TiO2",
+            "V2O5"
+        ],
+        "treatment": [],
+        "reaction": [
+            "dissociation",
+            "hydroformylation",
+            "hydrogenation",
+            "insertion"
+        ],
+        "reactant": [
+            "CO",
+            "Ethylene",
+            "carbon monoxide",
+            "ethylene"
+        ],
+        "characterization": []
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Elucidating Differences in Ethylene Hydroformylation and Carbon Monoxide Hydrogenation over Rh/SiO2 Catalysts",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Rh/SiO2 catalysts",
+                "Rh particles",
+                "MoO3",
+                "Sc2O3",
+                "TiO2",
+                "V2O5",
+                "Mn2O3",
+                "alkali metals",
+                "alkaline earth metals"
+            ],
+            "chemical_species": [
+                "Ethylene",
+                "Carbon monoxide",
+                "Methanol",
+                "C2-oxygenates",
+                "Organic oxygenates",
+                "Acyl",
+                "Alkyl"
+            ]
+        },
+        "processes": [
+            "Ethylene hydroformylation",
+            "Carbon monoxide hydrogenation",
+            "CO insertion",
+            "Metal-carbon bond hydrogenation",
+            "CO dissociation"
+        ],
+        "methods": [
+            "Catalytic response studies",
+            "Particle size control",
+            "Metal additive addition"
+        ],
+        "performance_metrics": [
+            "Catalytic activity",
+            "Selectivity (hydroformylation over hydrogenation)",
+            "Selectivity (organic oxygenates in CO hydrogenation)"
+        ],
+        "structure_property_relations": [
+            "Hydroformylation activity correlates with Rh edge and corner sites.",
+            "CO hydrogenation occurs on the surface of Rh particles."
+        ],
+        "mechanistic_insights": [
+            "Hydroformylation and hydrogenation of ethylene occur concurrently.",
+            "CO hydrogenation requires initial CO dissociation.",
+            "Group II-VIII metal oxides enhance CO dissociation.",
+            "Alkali and alkaline earth metals enhance CO insertion selectivity."
+        ],
+        "contextual_notes": [
+            "The term 'organic oxygenates' is used as a reflection of the degree of CO insertion.",
+            "The study suggests a difference in the key step of CO hydrogenation compared to hydroformylation."
+        ]
+    }
+}

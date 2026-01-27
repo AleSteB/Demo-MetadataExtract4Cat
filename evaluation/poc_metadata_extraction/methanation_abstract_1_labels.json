@@ -1,0 +1,91 @@
+{
+    "abstract": "A series of Mn-promoted 15 wt-% Ni/Al2O3 catalysts were prepared by an incipient wetness impregnation method. The effect of the Mn content on the activity of the Ni/Al2O3 catalysts for CO2 methanation and the comethanation of CO and CO2 in a fixed-bed reactor was investigated. The catalysts were characterized by N2 physisorption, hydrogen temperature-programmed reduction and desorption, carbon dioxide temperature-programmed desorption, X-ray diffraction and highresolution transmission electron microscopy. The presence of Mn increased the number of CO2 adsorption sites and inhibited Ni particle agglomeration due to improved Ni dispersion and weakened interactions between the nickel species and the support. The Mn-promoted 15 wt-% Ni/ Al2O3 catalysts had improved CO2 methanation activity especially at low temperatures (250 to 400 °C). The Mn content was varied from 0.86% to 2.54% and the best CO2 conversion was achieved with the 1.71Mn-Ni/Al2O3 catalyst. The co-methanation tests on the 1.71Mn-Ni/ Al2O3 catalyst indicated that adding Mn markedly enhanced the CO2 methanation activity especially at low temperatures but it had little influence on the CO methanation performance. CO2 methanation was more sensitive to the reaction temperature and the space velocity than the CO methanation in the co-methanation process.",
+    "manual-labels": {
+        "catalyst": [
+            "1.71Mn-Ni/ Al2O3",
+            "1.71Mn-Ni/Al2O3",
+            "Mn",
+            "Mn-promoted 15 wt-% Ni/ Al2O3 catalysts",
+            "Mn-promoted 15 wt-% Ni/Al2O3",
+            "Ni particle",
+            "Ni/Al2O3"
+        ],
+        "treatment": [
+            "incipient wetness impregnation"
+        ],
+        "reaction": [
+            "CO methanation",
+            "CO2 methanation",
+            "co-methanation",
+            "comethanation"
+        ],
+        "reactant": [
+            "CO",
+            "CO2"
+        ],
+        "characterization": [
+            "N2 physisorption",
+            "X-ray diffraction",
+            "carbon dioxide temperature-programmed desorption",
+            "highresolution transmission electron microscopy",
+            "hydrogen temperature-programmed reduction and desorption"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Mn-promoted Ni/Al2O3 catalysts for CO2 methanation and comethanation",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Ni/Al2O3",
+                "Al2O3",
+                "1.71Mn-Ni/Al2O3"
+            ],
+            "chemical_species": [
+                "CO2",
+                "CO",
+                "CH4",
+                "H2",
+                "Mn"
+            ]
+        },
+        "processes": [
+            "CO2 methanation",
+            "CO methanation",
+            "comethanation",
+            "Ni particle agglomeration"
+        ],
+        "methods": [
+            "incipient wetness impregnation method",
+            "N2 physisorption",
+            "hydrogen temperature-programmed reduction and desorption",
+            "carbon dioxide temperature-programmed desorption",
+            "X-ray diffraction",
+            "high-resolution transmission electron microscopy",
+            "fixed-bed reactor"
+        ],
+        "performance_metrics": [
+            "CO2 conversion",
+            "CO conversion",
+            "activity",
+            "space velocity"
+        ],
+        "structure_property_relations": [
+            "Mn content increased the number of CO2 adsorption sites",
+            "improved Ni dispersion",
+            "weakened interactions between the nickel species and the support"
+        ],
+        "mechanistic_insights": [
+            "Mn inhibited Ni particle agglomeration",
+            "Mn markedly enhanced the CO2 methanation activity",
+            "CO2 methanation was more sensitive to the reaction temperature and the space velocity than the CO methanation"
+        ],
+        "contextual_notes": [
+            "The Mn content was varied from 0.86% to 2.54%.",
+            "The best CO2 conversion was achieved with the 1.71Mn-Ni/Al2O3 catalyst.",
+            "The operating temperature range for improved CO2 methanation activity is 250 to 400 °C."
+        ]
+    }
+}

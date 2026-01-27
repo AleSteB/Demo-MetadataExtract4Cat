@@ -1,0 +1,77 @@
+{
+    "abstract": "The reaction mechanisms of heterogeneous hydro- formylation of ethylene and propylene were compared at 413−453 K using RhCo3/MCM-41 as catalysts. The reaction rates of propylene for both hydroformylation and the undesired side reaction of hydrogenation were found to be about one order of magnitude lower than those for ethylene in ﬂow reactor studies. The diﬀerence in the kinetic behavior between ethylene and propylene was investigated by measuring the reaction orders and apparent activation energies, and these macrokinetic observables were analyzed using the degree of rate control (DRC) method. In situ diﬀuse reﬂectance infrared Fourier transform spectroscopy (DRIFTS) experiments were performed to characterize the surface intermediates formed during the reactions. When the reactant was changed from ethylene to propylene, the IR peak corresponding to adsorbed CO exhibited a significant increase, while the IR peaks of the alkyl group decreased in magnitude. Combined with the DRIFTS results, DRC analysis indicates that the first step of olefin hydroformylation, the formation of an alkyl group on the catalyst surface, plays a key role in the diﬀerence between ethylene and propylene. This step is kinetically nonrelevant when ethylene is the reactant, but it is one of the rate-controlling steps for propylene. The low concentration of the adsorbed propyl group, which is a common intermediate shared by both hydroformylation and hydrogenation of propylene, decreases the rates of both reaction pathways as compared to ethylene. KEYWORDS: hydroformylation, ethylene, propylene, kinetics, degree of rate control.",
+    "manual-labels": {
+        "catalyst": [
+            "RhCo3/MCM-41"
+        ],
+        "treatment": [],
+        "reaction": [
+            "heterogeneous hydro- formylation",
+            "hydroformylation",
+            "hydrogenation"
+        ],
+        "reactant": [
+            "ethylene",
+            "olefin",
+            "propylene"
+        ],
+        "characterization": [
+            "DRC",
+            "DRIFTS",
+            "degree of rate control",
+            "diﬀuse reﬂectance infrared Fourier transform spectroscopy"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Reaction Mechanisms of Heterogeneous Hydroformylation of Ethylene and Propylene",
+            "source_type": "abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "RhCo3/MCM-41",
+                "catalyst surface"
+            ],
+            "chemical_species": [
+                "ethylene",
+                "propylene",
+                "CO",
+                "alkyl group",
+                "propyl group"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "hydrogenation"
+        ],
+        "methods": [
+            "flow reactor studies",
+            "DRIFTS (diffuse reflectance infrared Fourier transform spectroscopy)",
+            "DRC (degree of rate control) method"
+        ],
+        "performance_metrics": [
+            "reaction rates",
+            "reaction orders",
+            "apparent activation energies",
+            "conversion",
+            "selectivity"
+        ],
+        "structure_property_relations": [
+            "IR peak intensity of adsorbed CO correlates with propylene reactant",
+            "IR peak intensity of alkyl group correlates with propylene reactant"
+        ],
+        "mechanistic_insights": [
+            "Formation of an alkyl group on the catalyst surface is a key step in the difference between ethylene and propylene hydroformylation.",
+            "The alkyl group formation step is kinetically nonrelevant for ethylene but rate-controlling for propylene.",
+            "Low concentration of adsorbed propyl group limits both hydroformylation and hydrogenation rates of propylene compared to ethylene.",
+            "Propyl group is a common intermediate shared by both hydroformylation and hydrogenation of propylene."
+        ],
+        "contextual_notes": [
+            "Temperature range for the reaction is 413−453 K.",
+            "Reaction rates for propylene are approximately one order of magnitude lower than those for ethylene.",
+            "The DRC analysis is used to interpret the macrokinetic observables.",
+            "The observed changes in IR peaks suggest a difference in surface intermediates between ethylene and propylene reactions."
+        ]
+    }
+}

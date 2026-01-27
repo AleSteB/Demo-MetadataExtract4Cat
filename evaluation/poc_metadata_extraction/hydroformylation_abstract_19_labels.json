@@ -1,0 +1,71 @@
+{
+    "abstract": "Heterogeneous hydroformylation reactions have attracted much attention and Rh-based phosphides are highly active in converting styrene to phenylpropionaldehyde. In this work, we combined the characterization results and density functional theory (DFT) calculations to reveal that (111)-terminated facets are the main active sites for Rh-based phosphide catalysts. The DFT calculation results indicated that the Rh2P (111) facet is far more active than the (110) and (100) facets, due to its appropriate electronic structure and unique isolated Rh sites. Such well-defined compounds, containing only isolated monometallic active sites, have some similarities to single atom catalysts (SACs) and are named quasi single atom compounds (QSACs). We further considered the entropic contribution to the surface reactions on Rh7Pd1P4 (111) and predicted the activation energy using the energetic span model, which was consistent with the previously reported results obtained from experimental fitting. This result further confirms that (111)-terminated facets are the main active sites for Rh-based phosphides in heterogeneous styrene hydroformylation",
+    "manual-labels": {
+        "catalyst": [
+            "QSACs",
+            "Rh-based phosphide catalysts",
+            "Rh-based phosphides",
+            "Rh2P",
+            "Rh7Pd1P4",
+            "SACs",
+            "quasi single atom compounds",
+            "single atom catalysts"
+        ],
+        "treatment": [],
+        "reaction": [
+            "Heterogeneous hydroformylation",
+            "hydroformylation"
+        ],
+        "reactant": [
+            "styrene"
+        ],
+        "characterization": [
+            "DFT",
+            "DFT calculation",
+            "density functional theory"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Understanding Active Sites in Rh-based Phosphide Catalysts for Styrene Hydroformylation",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Rh-based phosphides",
+                "Rh2P",
+                "Rh7Pd1P4"
+            ],
+            "chemical_species": [
+                "styrene",
+                "phenylpropionaldehyde"
+            ]
+        },
+        "processes": [
+            "hydroformylation",
+            "styrene hydroformylation"
+        ],
+        "methods": [
+            "density functional theory (DFT) calculations",
+            "characterization"
+        ],
+        "performance_metrics": [
+            "activation energy"
+        ],
+        "structure_property_relations": [
+            "electronic structure of (111) facet influences activity",
+            "isolated Rh sites contribute to activity"
+        ],
+        "mechanistic_insights": [
+            "(111)-terminated facets are the main active sites",
+            "Rh2P (111) facet is more active than (110) and (100) facets",
+            "QSACs exhibit similarities to single atom catalysts (SACs)",
+            "entropic contribution to surface reactions"
+        ],
+        "contextual_notes": [
+            "QSACs are inferred to be similar to SACs based on the presence of isolated monometallic active sites.",
+            "Energetic span model is used to predict activation energy, consistent with experimental fitting results."
+        ]
+    }
+}

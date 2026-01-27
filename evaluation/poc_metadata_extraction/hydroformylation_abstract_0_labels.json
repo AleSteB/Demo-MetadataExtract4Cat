@@ -1,0 +1,78 @@
+{
+    "abstract": "A Rh/Al system with rhodium nanocrystals was prepared by reducing rhodium trichloride supported on silica with lithium aluminum hydride at low temperature in THF. After pretreatment in Ar and in CO/H2 the system was found to be an active catalyst of vapour phase propene hydroformylation at atmospheric pressure. The nature and composition of the active surface was studied by X-ray diffraction, X-ray photoemission spectroscopy (XPS) and Fourier transform-IR spectroscopy. Regioselectivity and chemoselectivity data are correlated to the proposed nature and morphology of the active sites of the catalyst derived from spectroscopic data. The Rh/Al system is compared with the Rh/B system we described in preceding papers.",
+    "manual-labels": {
+        "catalyst": [
+            "Rh/Al system",
+            "Rh/Al system with rhodium nanocrystals",
+            "Rh/B system",
+            "rhodium trichloride supported on silica with lithium aluminum hydride"
+        ],
+        "treatment": [
+            "reducing"
+        ],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "vapour phase propene"
+        ],
+        "characterization": [
+            "Fourier transform-IR spectroscopy",
+            "X-ray diffraction",
+            "X-ray photoemission spectroscopy",
+            "XPS"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Vapour Phase Propene Hydroformylation using a Rh/Al Catalyst",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Rh/Al system",
+                "silica",
+                "Rh/B system",
+                "rhodium nanocrystals"
+            ],
+            "chemical_species": [
+                "rhodium trichloride",
+                "lithium aluminum hydride",
+                "THF",
+                "Ar",
+                "CO",
+                "H2",
+                "propene",
+                "hydroformylation products"
+            ]
+        },
+        "processes": [
+            "propene hydroformylation",
+            "reduction",
+            "pretreatment"
+        ],
+        "methods": [
+            "X-ray diffraction",
+            "X-ray photoemission spectroscopy (XPS)",
+            "Fourier transform-IR spectroscopy"
+        ],
+        "performance_metrics": [
+            "regioselectivity",
+            "chemoselectivity",
+            "conversion",
+            "selectivity"
+        ],
+        "structure_property_relations": [
+            "correlation between spectroscopic data and the nature and morphology of active sites"
+        ],
+        "mechanistic_insights": [
+            "nature and composition of the active surface"
+        ],
+        "contextual_notes": [
+            "The Rh/Al system is being compared to a previously described Rh/B system.",
+            "The reduction of rhodium trichloride is performed at low temperature.",
+            "The active surface composition is inferred from spectroscopic data."
+        ]
+    }
+}

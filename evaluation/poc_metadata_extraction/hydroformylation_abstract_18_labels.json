@@ -1,0 +1,69 @@
+{
+    "abstract": "Monometallic Rh/MCM-41 and bimetallic RhM3/MCM-41 (M = Fe, Co, Ni, Cu, or Zn) catalysts are synthesized and tested for vapor\u0002phase ethylene hydroformylation reaction. Co is found to exhibit a significant promotion effect on the selectivity of hydroformylation to C3 oxygenates, followed by Fe and Cu, with Ni and Zn showing a negative effect. DFT calculations reveal that the addition of a secondary metal can provide a new type of site, being able to selectively tune the binding energies of reaction intermediates, and thus lead to different catalytic performances.",
+    "manual-labels": {
+        "catalyst": [
+            "Co",
+            "Cu",
+            "Fe",
+            "Monometallic Rh/MCM-41",
+            "Ni",
+            "Zn",
+            "bimetallic RhM3/MCM-41 (M = Fe, Co, Ni, Cu, or Zn)"
+        ],
+        "treatment": [
+            "addition"
+        ],
+        "reaction": [
+            "hydroformylation"
+        ],
+        "reactant": [
+            "vapor\u0002phase ethylene"
+        ],
+        "characterization": [
+            "DFT calculations"
+        ]
+    },
+    "llm-labels": {
+        "document_metadata": {
+            "title": "Vapor-Phase Ethylene Hydroformylation over Rh/MCM-41 and RhM3/MCM-41 Catalysts",
+            "source_type": "scientific abstract",
+            "publication_context": null
+        },
+        "entities": {
+            "materials": [
+                "Rh/MCM-41",
+                "MCM-41",
+                "RhFe/MCM-41",
+                "RhCo/MCM-41",
+                "RhNi/MCM-41",
+                "RhCu/MCM-41",
+                "RhZn/MCM-41"
+            ],
+            "chemical_species": [
+                "ethylene",
+                "C3 oxygenates"
+            ]
+        },
+        "processes": [
+            "vapor-phase ethylene hydroformylation reaction",
+            "hydroformylation"
+        ],
+        "methods": [
+            "DFT calculations",
+            "synthesis"
+        ],
+        "performance_metrics": [
+            "selectivity to C3 oxygenates"
+        ],
+        "structure_property_relations": [
+            "Addition of a secondary metal can provide a new type of site, being able to selectively tune the binding energies of reaction intermediates, and thus lead to different catalytic performances."
+        ],
+        "mechanistic_insights": [
+            "Secondary metal addition tunes binding energies of reaction intermediates."
+        ],
+        "contextual_notes": [
+            "M3 represents a secondary metal (Fe, Co, Ni, Cu, or Zn).",
+            "The promotion effect of Co on selectivity is significant, followed by Fe and Cu; Ni and Zn show a negative effect (inferred from the text)."
+        ]
+    }
+}
