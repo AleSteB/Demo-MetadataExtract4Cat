@@ -312,7 +312,7 @@ def call_ollama(user_input):
     # Extract JSON string from response
     try:
 #        response = ollama.generate(model="summit_demo_new", prompt=prompt)
-        response = ollama.generate(model="summit_demo_4b", prompt=prompt)
+        response = ollama.generate(model="demo_software_metadata_extraction", prompt=prompt)
     except Exception as e:
         print(f"Error calling Ollama API: {e}")
         return None
