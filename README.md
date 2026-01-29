@@ -31,7 +31,7 @@ This repository demonstrates using an NLP backend to extract fields such as name
   - pandas
 
 Note: The repository uses `codebase.py` for core functionality. That file may require additional packages or API keys depending on the implementation of the extraction backend (for example, a local LLM/OLLAMA client or a cloud API). Inspect `codebase.py` and `config.json` for any additional requirements.
-The LLMs are uploaded to Zenodo and can be found [here]()
+The LLMs are uploaded to Zenodo and can be found [here](https://zenodo.org/records/18390642)
 
 ## Suggested setup (Windows PowerShell)
 
